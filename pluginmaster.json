@@ -56,7 +56,7 @@
     "Author": "kaldigo",
     "Name": "Aetherloom",
     "InternalName": "Aetherloom",
-    "AssemblyVersion": "0.1.0.56",
+    "AssemblyVersion": "0.1.0.57",
     "Description": "Inspect Glamourer designs against the current character's carried and stored equipment.",
     "ApplicableVersion": "any",
     "DalamudApiLevel": 15,
@@ -67,11 +67,11 @@
     "Punchline": "Plan outfits from your FFXIV wardrobe.",
     "AcceptsFeedback": true,
     "RepoUrl": "https://github.com/kaldigo/FFXIVAetherloom",
-    "IconUrl": "https://raw.githubusercontent.com/kaldigo/FFXIVAetherloom/v0.1.0.56/assets/icon.png",
-    "Changelog": "Enable Copy to glamour plate for the plate currently being edited at a dresser or armoire. Copy enabled gear and accessories with the previewed main hand and paired off hand, handle both dye channels, report unavailable items and dyes, and stop if the editor closes or changes plate. Review and save the plate in game.",
-    "DownloadLinkInstall": "https://github.com/kaldigo/FFXIVAetherloom/releases/download/v0.1.0.56/Aetherloom.zip",
-    "DownloadLinkUpdate": "https://github.com/kaldigo/FFXIVAetherloom/releases/download/v0.1.0.56/Aetherloom.zip",
-    "DownloadLinkTesting": "https://github.com/kaldigo/FFXIVAetherloom/releases/download/v0.1.0.56/Aetherloom.zip"
+    "IconUrl": "https://raw.githubusercontent.com/kaldigo/FFXIVAetherloom/v0.1.0.57/assets/icon.png",
+    "Changelog": "Follow physically equipped slots when applying wardrobe designs. Empty gear and accessory slots no longer receive design items or dyes, including with ownership bypass. Removing gear clears its previous Aetherloom appearance; putting it back reapplies the active design in manual or assignment mode while preserving hair, linked bases and other appearance changes.",
+    "DownloadLinkInstall": "https://github.com/kaldigo/FFXIVAetherloom/releases/download/v0.1.0.57/Aetherloom.zip",
+    "DownloadLinkUpdate": "https://github.com/kaldigo/FFXIVAetherloom/releases/download/v0.1.0.57/Aetherloom.zip",
+    "DownloadLinkTesting": "https://github.com/kaldigo/FFXIVAetherloom/releases/download/v0.1.0.57/Aetherloom.zip"
   },
   {
     "Author": "kaldigo",
