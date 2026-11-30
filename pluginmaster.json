@@ -54,7 +54,7 @@
     "Author": "kaldigo",
     "Name": "Aetherloom",
     "InternalName": "Aetherloom",
-    "AssemblyVersion": "0.1.0.63",
+    "AssemblyVersion": "0.1.0.64",
     "Description": "Inspect Glamourer designs against the current character's carried and stored equipment.",
     "ApplicableVersion": "any",
     "DalamudApiLevel": 15,
@@ -65,11 +65,11 @@
     "Punchline": "Plan outfits from your FFXIV wardrobe.",
     "AcceptsFeedback": true,
     "RepoUrl": "https://github.com/kaldigo/FFXIVAetherloom",
-    "IconUrl": "https://raw.githubusercontent.com/kaldigo/FFXIVAetherloom/v0.1.0.63/assets/icon.png",
-    "Changelog": "Report skipped items and unavailable dyes when copying to a native glamour plate, through the configured plugin chat channel. Keep ownership skips silent for manual character application and automatic glamour assignments. Successful copies and ordinary editor cancellations remain silent.",
-    "DownloadLinkInstall": "https://github.com/kaldigo/FFXIVAetherloom/releases/download/v0.1.0.63/Aetherloom.zip",
-    "DownloadLinkUpdate": "https://github.com/kaldigo/FFXIVAetherloom/releases/download/v0.1.0.63/Aetherloom.zip",
-    "DownloadLinkTesting": "https://github.com/kaldigo/FFXIVAetherloom/releases/download/v0.1.0.63/Aetherloom.zip"
+    "IconUrl": "https://raw.githubusercontent.com/kaldigo/FFXIVAetherloom/v0.1.0.64/assets/icon.png",
+    "Changelog": "Add a Settings page with clipboard exports for all design items and physically missing gear, including exempt items. Configure ownership requirements for Online Store, seasonal event, PvP and other in-game sources. Preserve existing defaults, enforce restricted overlapping sources, keep unknown sources restricted, and update the active outfit and missing-item indicators when settings change.",
+    "DownloadLinkInstall": "https://github.com/kaldigo/FFXIVAetherloom/releases/download/v0.1.0.64/Aetherloom.zip",
+    "DownloadLinkUpdate": "https://github.com/kaldigo/FFXIVAetherloom/releases/download/v0.1.0.64/Aetherloom.zip",
+    "DownloadLinkTesting": "https://github.com/kaldigo/FFXIVAetherloom/releases/download/v0.1.0.64/Aetherloom.zip"
   },
   {
     "Author": "kaldigo",
