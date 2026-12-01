@@ -30,7 +30,7 @@
     "Author": "kaldigo",
     "Name": "Aetherform",
     "InternalName": "Aetherform",
-    "AssemblyVersion": "0.4.0.37",
+    "AssemblyVersion": "0.4.0.38",
     "ApplicableVersion": "any",
     "DalamudApiLevel": 15,
     "LoadRequiredState": 0,
@@ -44,17 +44,17 @@
       "aetherform",
       "penumbra"
     ],
-    "IconUrl": "https://raw.githubusercontent.com/kaldigo/FFXIVAetherform/v0.4.0.37/assets/icon.png",
-    "DownloadLinkInstall": "https://github.com/kaldigo/FFXIVAetherform/releases/download/v0.4.0.37/Aetherform.zip",
-    "DownloadLinkUpdate": "https://github.com/kaldigo/FFXIVAetherform/releases/download/v0.4.0.37/Aetherform.zip",
-    "DownloadLinkTesting": "https://github.com/kaldigo/FFXIVAetherform/releases/download/v0.4.0.37/Aetherform.zip",
-    "Changelog": "Adds the custom-fit catalog with approved draped White Moonfire Happi and Summer Sunset Beach Cover-up meshes for all four breast sizes and both lower-body sizes. Finished fits select the reviewed size directly, preserve mod options/tabs and cache in the background. Rules and reference-mesh variants remain supported; mismatched bodies safely use the normal resolver."
+    "IconUrl": "https://raw.githubusercontent.com/kaldigo/FFXIVAetherform/v0.4.0.38/assets/icon.png",
+    "DownloadLinkInstall": "https://github.com/kaldigo/FFXIVAetherform/releases/download/v0.4.0.38/Aetherform.zip",
+    "DownloadLinkUpdate": "https://github.com/kaldigo/FFXIVAetherform/releases/download/v0.4.0.38/Aetherform.zip",
+    "DownloadLinkTesting": "https://github.com/kaldigo/FFXIVAetherform/releases/download/v0.4.0.38/Aetherform.zip",
+    "Changelog": "Adds analysis-aware 1x runtime refits with native model export, updated vanilla-to-Aetherform fallback mapping, and shared movement conversion. Generated Penumbra mods now use Sizes and Options tabs; sizes include Hip Dips/Soft Butt, and selectable customization choices use [AL]. Source option menus are replaced by the selected appearance. The optional checked runtime downloads once; existing fitting stays available during setup and offline. Seven validated source analyses are bundled; other items use the updated existing solver."
   },
   {
     "Author": "kaldigo",
     "Name": "Aetherloom",
     "InternalName": "Aetherloom",
-    "AssemblyVersion": "0.1.0.65",
+    "AssemblyVersion": "0.1.0.66",
     "Description": "Inspect Glamourer designs against the current character's carried and stored equipment.",
     "ApplicableVersion": "any",
     "DalamudApiLevel": 15,
@@ -65,11 +65,11 @@
     "Punchline": "Plan outfits from your FFXIV wardrobe.",
     "AcceptsFeedback": true,
     "RepoUrl": "https://github.com/kaldigo/FFXIVAetherloom",
-    "IconUrl": "https://raw.githubusercontent.com/kaldigo/FFXIVAetherloom/v0.1.0.65/assets/icon.png",
-    "Changelog": "Fix the startup failure caused by synthetic negative currency IDs in the ownership source catalogue. Exclude non-item records during generation and safely filter invalid IDs during loading. Add a regression check that loads the actual bundled catalogue through the runtime parser.",
-    "DownloadLinkInstall": "https://github.com/kaldigo/FFXIVAetherloom/releases/download/v0.1.0.65/Aetherloom.zip",
-    "DownloadLinkUpdate": "https://github.com/kaldigo/FFXIVAetherloom/releases/download/v0.1.0.65/Aetherloom.zip",
-    "DownloadLinkTesting": "https://github.com/kaldigo/FFXIVAetherloom/releases/download/v0.1.0.65/Aetherloom.zip"
+    "IconUrl": "https://raw.githubusercontent.com/kaldigo/FFXIVAetherloom/v0.1.0.66/assets/icon.png",
+    "Changelog": "Refresh Mog Station and event exemptions from current acquisition sources.",
+    "DownloadLinkInstall": "https://github.com/kaldigo/FFXIVAetherloom/releases/download/v0.1.0.66/Aetherloom.zip",
+    "DownloadLinkUpdate": "https://github.com/kaldigo/FFXIVAetherloom/releases/download/v0.1.0.66/Aetherloom.zip",
+    "DownloadLinkTesting": "https://github.com/kaldigo/FFXIVAetherloom/releases/download/v0.1.0.66/Aetherloom.zip"
   },
   {
     "Author": "kaldigo",
