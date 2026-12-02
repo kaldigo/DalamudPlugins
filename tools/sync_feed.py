@@ -7,7 +7,7 @@ import urllib.request
 from urllib.parse import urlparse
 import tempfile
 from release_tools import validate_package
-from testing_channels import compose_channels, validate_config
+from testing_channels import compose_channels, validate_config, refresh_followed_sources
 
 ROOT = Path(__file__).resolve().parents[1]
 REQUIRED = ['InternalName', 'Name', 'Author', 'AssemblyVersion', 'DalamudApiLevel',
@@ -80,8 +80,9 @@ def validate_policies(policies, expected):
     if set(policies) != expected or any(item.get('mode') not in modes for item in policies.values()):
         raise ValueError('Every configured plugin must have an explicit release policy')
     for name, policy in policies.items():
-        if policy['mode'] == 'testing-only' and (name != 'RotationSolver' or
-                policy.get('repository') != 'kaldigo/RotationSolverReborn'):
+        if policy['mode'] == 'testing-only' and (name, policy.get('repository')) not in {
+                ('RotationSolver', 'kaldigo/RotationSolverReborn'),
+                ('XivSyncManager', 'kaldigo/xiv-sync-manager')}:
             raise ValueError('Unreviewed testing-only policy')
 
 
@@ -133,6 +134,7 @@ def main():
             policy = policies[entry['InternalName']]
             if policy['mode'] in ['reviewed-source-release', 'routine-auto-release'] and stable_fields(old.get(entry['InternalName'], {})) != stable_fields(entry):
                 verify_publication(entry, policy)
+        refresh_followed_sources(testing)
         feed = compose_channels(feed, testing)
         validate(feed)
         feed.sort(key=lambda entry: entry['Name'].casefold())
@@ -140,6 +142,7 @@ def main():
         temporary = ROOT / '.pluginmaster.tmp'
         temporary.write_text(json.dumps(feed, indent=2) + '\n', encoding='utf-8')
         temporary.replace(ROOT / 'pluginmaster.json')
+        (ROOT / 'testing-sources.json').write_text(json.dumps(testing, indent=2) + '\n', encoding='utf-8')
     print('Validated:', ', '.join(entry['InternalName'] for entry in feed))
 
 

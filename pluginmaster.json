@@ -265,5 +265,35 @@
     "DownloadLinkInstall": "https://github.com/kaldigo/WrathCombo/releases/download/v1.0.4.89/WrathCombo.zip",
     "DownloadLinkUpdate": "https://github.com/kaldigo/WrathCombo/releases/download/v1.0.4.89/WrathCombo.zip",
     "DownloadLinkTesting": "https://github.com/kaldigo/WrathCombo/releases/download/v1.0.4.89/WrathCombo.zip"
+  },
+  {
+    "Author": "XIV Sync Manager contributors",
+    "Name": "XIV Sync Manager (Honse testing fork)",
+    "InternalName": "XivSyncManager",
+    "AssemblyVersion": "0.1.1.2",
+    "Description": "Alpha test release for in-game evaluation. Remember duplicate characters across Lightless Sync, Snowcloak, PlayerSync, and Honse Farm. Pause individual characters, reorder service priority, and choose from twelve themes in one window.",
+    "ApplicableVersion": "any",
+    "RepoUrl": "https://github.com/kaldigo/xiv-sync-manager",
+    "Tags": [
+      "sync",
+      "mods",
+      "management",
+      "alpha"
+    ],
+    "DalamudApiLevel": 15,
+    "LoadRequiredState": 0,
+    "LoadSync": false,
+    "CanUnloadAsync": false,
+    "LoadPriority": 0,
+    "Punchline": "Alpha test: manage overlapping syncs and pause individual players.",
+    "AcceptsFeedback": true,
+    "DownloadLinkInstall": "https://github.com/kaldigo/xiv-sync-manager/releases/download/v0.1.1.2/XivSyncManager.zip",
+    "DownloadLinkUpdate": "https://github.com/kaldigo/xiv-sync-manager/releases/download/v0.1.1.2/XivSyncManager.zip",
+    "DownloadLinkTesting": "https://github.com/kaldigo/xiv-sync-manager/releases/download/v0.1.1.2/XivSyncManager.zip",
+    "IsTestingExclusive": true,
+    "IconUrl": "https://raw.githubusercontent.com/kaldigo/xiv-sync-manager/testing/assets/icon.png",
+    "Changelog": "Testing fork: Honse Farm priority, fallback, media, connection and appearance recovery integration. Existing upstream features retained. Native in-game acceptance remains pending.",
+    "TestingAssemblyVersion": "0.1.1.2",
+    "TestingDalamudApiLevel": 15
   }
 ]

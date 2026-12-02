@@ -75,5 +75,15 @@
     "channel": "preview",
     "workflow": "release-fork.yml",
     "versioning": "four-part-incrementing-revision"
+  },
+  "XivSyncManager": {
+    "mode": "testing-only",
+    "repository": "kaldigo/xiv-sync-manager",
+    "workflow": "release-fork.yml",
+    "branch": "testing",
+    "publication": "verified-immutable-testing-tag",
+    "upstream": "TexNevada/xiv-sync-manager",
+    "automation": "routine-documentation-only",
+    "versioning": "four-part-incrementing-revision"
   }
 }

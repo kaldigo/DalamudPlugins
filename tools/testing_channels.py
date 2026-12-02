@@ -29,8 +29,16 @@ def validate_config(config):
             raise ValueError('Unexpected candidate repository')
         if 'testing_only' in entry and not isinstance(entry['testing_only'], bool):
             raise ValueError('testing_only must be a boolean')
+        follow = entry.get('follow_source_feed')
+        if follow is not None and (name != 'XivSyncManager' or entry['repository'] != 'kaldigo/xiv-sync-manager'
+                or follow != 'https://raw.githubusercontent.com/kaldigo/xiv-sync-manager/testing/pluginmaster.json'
+                or not entry.get('testing_only')):
+            raise ValueError('Unreviewed automatic testing source')
         candidate = entry.get('candidate')
-        if candidate is not None and not re.fullmatch(
+        shared_testing = (name == 'XivSyncManager' and entry['repository'] == 'kaldigo/xiv-sync-manager'
+                          and entry.get('testing_only') and candidate is not None and re.fullmatch(
+                              r'https://github.com/kaldigo/xiv-sync-manager/releases/download/v\d+\.\d+\.\d+\.\d+/pluginmaster\.json', candidate))
+        if candidate is not None and not shared_testing and not re.fullmatch(
                 re.escape('https://github.com/' + entry['repository'] + '/releases/download/testing-v') +
                 r'\d+\.\d+\.\d+\.\d+/testing-release\.json', candidate):
             raise ValueError('Candidate must reference an immutable testing release')
@@ -76,7 +84,12 @@ def verify_candidate(name, registration, read=fetch):
     location = registration['candidate']
     candidate = json.loads(read(location))
     base = location.rsplit('/', 1)[0]
-    tag_version = base.rsplit('/testing-v', 1)[1]
+    shared_testing = name == 'XivSyncManager' and location.endswith('/pluginmaster.json')
+    if shared_testing:
+        if not isinstance(candidate, list) or len(candidate) != 1 or not candidate[0].get('IsTestingExclusive'):
+            raise ValueError('Expected exactly one testing-only source entry')
+        candidate = candidate[0]
+    tag_version = base.rsplit('/v' if shared_testing else '/testing-v', 1)[1]
     expected = base + '/' + name + '.zip'
     if candidate['InternalName'] != name or candidate['AssemblyVersion'] != tag_version or candidate['DownloadLinkTesting'] != expected:
         raise ValueError('Candidate manifest differs from registered identity/version/artifact')
@@ -92,6 +105,33 @@ def verify_candidate(name, registration, read=fetch):
         if any(packaged.get(key) != expected for key in ['DownloadLinkInstall', 'DownloadLinkUpdate', 'DownloadLinkTesting']):
             raise ValueError('Packaged links differ from immutable artifact')
     return candidate
+
+
+def refresh_followed_sources(config, read=fetch, warn=print):
+    validate_config(config)
+    for name, registration in config['plugins'].items():
+        source = registration.get('follow_source_feed')
+        if not source:
+            continue
+        try:
+            entries = json.loads(read(source))
+            if not isinstance(entries, list) or len(entries) != 1:
+                raise ValueError('Expected one source entry')
+            entry = entries[0]
+            if entry.get('InternalName') != name or not entry.get('IsTestingExclusive'):
+                raise ValueError('Source identity or testing channel changed')
+            selected = version(entry['AssemblyVersion'])
+            current = registration.get('candidate')
+            if current and selected <= version(current.rsplit('/v', 1)[1].split('/')[0]):
+                continue
+            expected = f"https://github.com/{registration['repository']}/releases/download/v{entry['AssemblyVersion']}/{name}.zip"
+            if entry.get('DownloadLinkTesting') != expected:
+                raise ValueError('Source does not point to its immutable fork release')
+            proposal = dict(registration, candidate=expected.rsplit('/', 1)[0] + '/pluginmaster.json')
+            verify_candidate(name, proposal, read)
+            registration['candidate'] = proposal['candidate']
+        except Exception as error:
+            warn(f'Keeping previous testing candidate for {name}: {error}')
 
 
 def compose_channels(stable, config, verify=verify_candidate, warn=print):

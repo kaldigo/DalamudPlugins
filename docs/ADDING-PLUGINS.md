@@ -66,3 +66,11 @@ workflow; adding a feed entry by itself does not authorise arbitrary source buil
 `testing-sources.json` registers verified immutable candidates. `sync_feed.py` overlays them into the same main feed entry using `TestingAssemblyVersion`, `TestingDalamudApiLevel` and `DownloadLinkTesting`. Stable source feeds remain independent. Missing/invalid candidates do not block stable refreshes.
 
 RotationSolver has an explicitly approved `testing-only` policy and no stable source. It is advertised with `IsTestingExclusive: true` and its existing identity, only after verifying the fork's testing archive. Its upstream project/icon metadata is retained; download links must point to the fork. This does not enable automatic upstream merging or stable publication for RSR.
+
+XivSyncManager is an explicitly approved testing-only maintained fork. Its testing
+branch uses the reviewed shared release actions and conservative routine-documentation
+merges. The central registration follows its public source feed only after verifying
+the exact immutable release manifest, archive, and checksum; candidates never downgrade.
+Its v-prefixed pluginmaster.json release assets remain testing-exclusive. No stable
+source or stable promotion is authorized. Other integrations and conflicting updates
+remain manual review items in the fork, not upstream contribution PRs.

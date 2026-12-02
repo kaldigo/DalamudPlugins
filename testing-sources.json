@@ -17,6 +17,12 @@
     "Aetherform": {
       "repository": "kaldigo/FFXIVAetherform",
       "candidate": "https://github.com/kaldigo/FFXIVAetherform/releases/download/testing-v0.4.0.56/testing-release.json"
+    },
+    "XivSyncManager": {
+      "repository": "kaldigo/xiv-sync-manager",
+      "candidate": "https://github.com/kaldigo/xiv-sync-manager/releases/download/v0.1.1.2/pluginmaster.json",
+      "testing_only": true,
+      "follow_source_feed": "https://raw.githubusercontent.com/kaldigo/xiv-sync-manager/testing/pluginmaster.json"
     }
   }
 }

@@ -8,7 +8,7 @@ import unittest
 import zipfile
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'tools'))
-from testing_channels import overlay, validate_config, verify_candidate, compose_channels
+from testing_channels import overlay, validate_config, verify_candidate, compose_channels, refresh_followed_sources
 
 
 class TestingCompositionTests(unittest.TestCase):
@@ -105,3 +105,60 @@ class TestingCompositionTests(unittest.TestCase):
 
 
 if __name__ == '__main__': unittest.main()
+
+
+class FollowedTestingSourceTests(unittest.TestCase):
+    def fixture(self):
+        base = 'https://github.com/kaldigo/xiv-sync-manager/releases/download/v0.1.1.2'
+        entry = dict(InternalName='XivSyncManager', AssemblyVersion='0.1.1.2', DalamudApiLevel=15, IsTestingExclusive=True,
+                     DownloadLinkInstall=base+'/XivSyncManager.zip', DownloadLinkUpdate=base+'/XivSyncManager.zip', DownloadLinkTesting=base+'/XivSyncManager.zip')
+        registration = dict(repository='kaldigo/xiv-sync-manager', testing_only=True,
+                            candidate=base.replace('0.1.1.2','0.1.1.1')+'/pluginmaster.json',
+                            follow_source_feed='https://raw.githubusercontent.com/kaldigo/xiv-sync-manager/testing/pluginmaster.json')
+        config = dict(stable_feed='https://raw.githubusercontent.com/kaldigo/DalamudPlugins/main/pluginmaster.json', plugins={'XivSyncManager': registration})
+        output = io.BytesIO()
+        with zipfile.ZipFile(output, 'w') as zipped:
+            zipped.writestr('XivSyncManager.dll', b'fixture')
+            zipped.writestr('XivSyncManager.json',json.dumps(entry))
+        archive=output.getvalue()
+        data={registration['follow_source_feed']:json.dumps([entry]).encode(), base+'/pluginmaster.json':json.dumps([entry]).encode(),
+              base+'/XivSyncManager.zip':archive, base+'/SHA256SUMS.txt':(hashlib.sha256(archive).hexdigest()+'  XivSyncManager.zip').encode()}
+        return config, data, base
+
+    def test_advance_only_after_immutable_archive_verification(self):
+        config,data,base=self.fixture()
+        refresh_followed_sources(config,data.__getitem__)
+        self.assertEqual(config['plugins']['XivSyncManager']['candidate'],base+'/pluginmaster.json')
+        result=compose_channels([dict(InternalName='Accord',AssemblyVersion='1.0.0.0')],config,
+                                lambda name, reg: verify_candidate(name,reg,data.__getitem__))
+        self.assertTrue(result[-1]['IsTestingExclusive'])
+        self.assertEqual(result[-1]['TestingAssemblyVersion'],'0.1.1.2')
+
+    def test_tampered_or_missing_publication_retains_previous_candidate(self):
+        for bad in ['archive','manifest']:
+            config,data,base=self.fixture()
+            before=copy.deepcopy(config)
+            if bad=='archive': data[base+'/XivSyncManager.zip']+=b'tampered'
+            else: del data[base+'/pluginmaster.json']
+            warnings=[]
+            refresh_followed_sources(config,data.__getitem__,warnings.append)
+            self.assertEqual(config,before)
+            self.assertEqual(len(warnings),1)
+
+    def test_downgrade_and_channel_change_do_not_advance(self):
+        config,data,base=self.fixture()
+        config['plugins']['XivSyncManager']['candidate']=base.replace('0.1.1.2','0.1.1.9')+'/pluginmaster.json'
+        before=copy.deepcopy(config)
+        refresh_followed_sources(config,data.__getitem__)
+        self.assertEqual(config,before)
+        config,data,base=self.fixture()
+        source=config['plugins']['XivSyncManager']['follow_source_feed']
+        entry=json.loads(data[source]); entry[0]['IsTestingExclusive']=False; data[source]=json.dumps(entry).encode()
+        before=copy.deepcopy(config)
+        refresh_followed_sources(config,data.__getitem__,lambda _:None)
+        self.assertEqual(config,before)
+
+    def test_unreviewed_auto_source_is_rejected(self):
+        config,_,_=self.fixture()
+        config['plugins']['XivSyncManager']['follow_source_feed']='https://example.com/feed.json'
+        with self.assertRaises(ValueError): validate_config(config)
