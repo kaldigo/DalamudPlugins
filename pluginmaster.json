@@ -47,9 +47,9 @@
     "IconUrl": "https://raw.githubusercontent.com/kaldigo/FFXIVAetherform/v0.4.0.37/assets/icon.png",
     "DownloadLinkInstall": "https://github.com/kaldigo/FFXIVAetherform/releases/download/v0.4.0.37/Aetherform.zip",
     "DownloadLinkUpdate": "https://github.com/kaldigo/FFXIVAetherform/releases/download/v0.4.0.37/Aetherform.zip",
-    "DownloadLinkTesting": "https://github.com/kaldigo/FFXIVAetherform/releases/download/testing-v0.4.0.53/Aetherform.zip",
+    "DownloadLinkTesting": "https://github.com/kaldigo/FFXIVAetherform/releases/download/testing-v0.4.0.54/Aetherform.zip",
     "Changelog": "Adds the custom-fit catalog with approved draped White Moonfire Happi and Summer Sunset Beach Cover-up meshes for all four breast sizes and both lower-body sizes. Finished fits select the reviewed size directly, preserve mod options/tabs and cache in the background. Rules and reference-mesh variants remain supported; mismatched bodies safely use the normal resolver.",
-    "TestingAssemblyVersion": "0.4.0.53",
+    "TestingAssemblyVersion": "0.4.0.54",
     "TestingDalamudApiLevel": 15
   },
   {
