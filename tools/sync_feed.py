@@ -82,7 +82,8 @@ def validate_policies(policies, expected):
     for name, policy in policies.items():
         if policy['mode'] == 'testing-only' and (name, policy.get('repository')) not in {
                 ('RotationSolver', 'kaldigo/RotationSolverReborn'),
-                ('XivSyncManager', 'kaldigo/xiv-sync-manager')}:
+                ('XivSyncManager', 'kaldigo/xiv-sync-manager'),
+                ('AetherSync', 'kaldigo/AetherSync')}:
             raise ValueError('Unreviewed testing-only policy')
 
 

@@ -10,6 +10,7 @@ import urllib.request
 import zipfile
 
 ROOT = Path(__file__).resolve().parents[1]
+REVIEWED_SHARED_TESTING = {'XivSyncManager': 'kaldigo/xiv-sync-manager', 'AetherSync': 'kaldigo/AetherSync'}
 
 
 def version(value):
@@ -30,14 +31,14 @@ def validate_config(config):
         if 'testing_only' in entry and not isinstance(entry['testing_only'], bool):
             raise ValueError('testing_only must be a boolean')
         follow = entry.get('follow_source_feed')
-        if follow is not None and (name != 'XivSyncManager' or entry['repository'] != 'kaldigo/xiv-sync-manager'
-                or follow != 'https://raw.githubusercontent.com/kaldigo/xiv-sync-manager/testing/pluginmaster.json'
+        if follow is not None and (REVIEWED_SHARED_TESTING.get(name) != entry['repository']
+                or follow != 'https://raw.githubusercontent.com/' + entry['repository'] + '/testing/pluginmaster.json'
                 or not entry.get('testing_only')):
             raise ValueError('Unreviewed automatic testing source')
         candidate = entry.get('candidate')
-        shared_testing = (name == 'XivSyncManager' and entry['repository'] == 'kaldigo/xiv-sync-manager'
+        shared_testing = (REVIEWED_SHARED_TESTING.get(name) == entry['repository']
                           and entry.get('testing_only') and candidate is not None and re.fullmatch(
-                              r'https://github.com/kaldigo/xiv-sync-manager/releases/download/v\d+\.\d+\.\d+\.\d+/pluginmaster\.json', candidate))
+                              re.escape('https://github.com/' + entry['repository']) + r'/releases/download/v\d+\.\d+\.\d+\.\d+/pluginmaster\.json', candidate))
         if candidate is not None and not shared_testing and not re.fullmatch(
                 re.escape('https://github.com/' + entry['repository'] + '/releases/download/testing-v') +
                 r'\d+\.\d+\.\d+\.\d+/testing-release\.json', candidate):
@@ -84,7 +85,8 @@ def verify_candidate(name, registration, read=fetch):
     location = registration['candidate']
     candidate = json.loads(read(location))
     base = location.rsplit('/', 1)[0]
-    shared_testing = name == 'XivSyncManager' and location.endswith('/pluginmaster.json')
+    shared_testing = (location.endswith('/pluginmaster.json') and name in REVIEWED_SHARED_TESTING
+                      and REVIEWED_SHARED_TESTING[name] == registration.get('repository'))
     if shared_testing:
         if not isinstance(candidate, list) or len(candidate) != 1 or not candidate[0].get('IsTestingExclusive'):
             raise ValueError('Expected exactly one testing-only source entry')

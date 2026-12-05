@@ -23,6 +23,12 @@
       "candidate": "https://github.com/kaldigo/xiv-sync-manager/releases/download/v0.1.1.2/pluginmaster.json",
       "testing_only": true,
       "follow_source_feed": "https://raw.githubusercontent.com/kaldigo/xiv-sync-manager/testing/pluginmaster.json"
+    },
+    "AetherSync": {
+      "repository": "kaldigo/AetherSync",
+      "testing_only": true,
+      "follow_source_feed": "https://raw.githubusercontent.com/kaldigo/AetherSync/testing/pluginmaster.json",
+      "candidate": "https://github.com/kaldigo/AetherSync/releases/download/v3.3.3.1/pluginmaster.json"
     }
   }
 }

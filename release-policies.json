@@ -85,5 +85,15 @@
     "upstream": "TexNevada/xiv-sync-manager",
     "automation": "routine-documentation-only",
     "versioning": "four-part-incrementing-revision"
+  },
+  "AetherSync": {
+    "mode": "testing-only",
+    "repository": "kaldigo/AetherSync",
+    "workflow": "aethersync.yml",
+    "branch": "testing",
+    "publication": "verified-immutable-testing-tag",
+    "upstream": "https://git.lightless-sync.org/Lightless-Sync/LightlessClient",
+    "automation": "owner-approved-automatic-rebrand",
+    "versioning": "four-part-incrementing-revision"
   }
 }

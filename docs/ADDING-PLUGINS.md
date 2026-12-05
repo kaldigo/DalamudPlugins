@@ -74,3 +74,13 @@ the exact immutable release manifest, archive, and checksum; candidates never do
 Its v-prefixed pluginmaster.json release assets remain testing-exclusive. No stable
 source or stable promotion is authorized. Other integrations and conflicting updates
 remain manual review items in the fork, not upstream contribution PRs.
+
+AetherSync is an owner-approved testing-only rebrand of LightlessClient. The owner
+explicitly authorized automatic upstream stable source and dependency updates,
+rather than the default documentation-only merge policy. Its workflow preserves
+upstream history and the wire API, generates the isolated client identity, tests
+transformation boundaries, and uses pinned shared immutable release actions. Merge
+conflicts, changed transformation contexts or failed builds stop publication. This
+exception applies only to kaldigo/AetherSync. Central registration follows its
+verified immutable v-prefixed source releases and never promotes them to stable.
+Native in-game coexistence acceptance remains explicit and cannot be proven by CI.
