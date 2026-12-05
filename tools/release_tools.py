@@ -177,6 +177,7 @@ if __name__ == '__main__':
     parser.add_argument('--plan', required=True)
     parser.add_argument('--branch', default='master')
     parser.add_argument('--assets', default='artifacts')
+    parser.add_argument('--stable', action='store_true', help='Explicitly publish a stable GitHub release')
     args = parser.parse_args()
     if args.operation == 'plan':
         pages = json.loads(gh('api', f'repos/{args.repo}/releases?per_page=100', '--paginate', '--slurp'))
@@ -197,4 +198,4 @@ if __name__ == '__main__':
                     output.write(f'{key}={str(result[key]).lower()}\n')
         print(json.dumps(result))
     else:
-        publish(Path(args.assets).resolve(), json.loads(Path(args.plan).read_text()), args.branch)
+        publish(Path(args.assets).resolve(), json.loads(Path(args.plan).read_text()), args.branch, preview=not args.stable)

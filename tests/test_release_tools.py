@@ -85,6 +85,32 @@ class ReleaseTests(unittest.TestCase):
                 releases.publish(folder, release, 'master')
                 update.assert_called_once()
 
+    def test_stable_publication_is_explicit_and_preview_remains_default(self):
+        for preview in [True, False]:
+            with self.subTest(preview=preview), tempfile.TemporaryDirectory(prefix='channel-release-test-') as temporary:
+                folder=Path(temporary)
+                release=dict(skip=False,repo='kaldigo/AetherSync',internal_name='AetherSync',tag='v3.3.3.7',
+                             version='3.3.3.7',commit='a'*40,marker='source-marker')
+                (folder/'pluginmaster.json').write_text('[]')
+                (folder/'AetherSync.zip').write_bytes(b'archive')
+                (folder/'SHA256SUMS.txt').write_text('fixture')
+                assets=[dict(name=name,state='uploaded',size=(folder/name).stat().st_size,
+                             digest='sha256:'+hashlib.sha256((folder/name).read_bytes()).hexdigest())
+                        for name in ['pluginmaster.json','AetherSync.zip','SHA256SUMS.txt']]
+                def gh(*args):
+                    return json.dumps({'assets':assets}) if args[0]=='api' else ''
+                with patch.object(releases,'validate_package',return_value={}), \
+                     patch.object(releases.subprocess,'check_output',side_effect=['already-tagged',release['commit']]), \
+                     patch.object(releases.subprocess,'run'), \
+                     patch.object(releases,'find_release',side_effect=[None,{'id':123}]), \
+                     patch.object(releases,'gh',side_effect=gh) as commands, \
+                     patch.object(releases,'update_feed') as update:
+                    if preview: releases.publish(folder,release,'testing')
+                    else: releases.publish(folder,release,'testing',preview=False)
+                    create=next(call.args for call in commands.call_args_list if call.args[:2]==('release','create'))
+                    self.assertEqual('--prerelease' in create,preview)
+                    update.assert_called_once()
+
 
 if __name__ == '__main__':
     unittest.main()

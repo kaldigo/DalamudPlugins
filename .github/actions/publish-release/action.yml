@@ -4,12 +4,20 @@ inputs:
   default-branch:
     required: true
     description: Source repository default branch
+  prerelease:
+    required: false
+    default: 'true'
+    description: Publish as a GitHub prerelease; stable publication requires explicit owner authorization
 runs:
   using: composite
   steps:
     - shell: pwsh
       env:
         DEFAULT_BRANCH: ${{ inputs.default-branch }}
+        RELEASE_PREVIEW: ${{ inputs.prerelease }}
       run: |
-        python "${{ github.action_path }}/../../../tools/release_tools.py" publish --plan "$env:RUNNER_TEMP/plugin-release-plan.json" --branch $env:DEFAULT_BRANCH
+        $arguments = @("${{ github.action_path }}/../../../tools/release_tools.py", 'publish', '--plan', "$env:RUNNER_TEMP/plugin-release-plan.json", '--branch', $env:DEFAULT_BRANCH)
+        if ($env:RELEASE_PREVIEW -eq 'false') { $arguments += '--stable' }
+        elseif ($env:RELEASE_PREVIEW -ne 'true') { throw 'prerelease must be true or false' }
+        python @arguments
         if ($LASTEXITCODE) { exit $LASTEXITCODE }
