@@ -24,12 +24,6 @@
       "testing_only": true,
       "follow_source_feed": "https://raw.githubusercontent.com/kaldigo/xiv-sync-manager/testing/pluginmaster.json"
     },
-    "AetherSync": {
-      "repository": "kaldigo/AetherSync",
-      "testing_only": true,
-      "follow_source_feed": "https://raw.githubusercontent.com/kaldigo/AetherSync/testing/pluginmaster.json",
-      "candidate": "https://github.com/kaldigo/AetherSync/releases/download/v3.3.3.6/pluginmaster.json"
-    },
     "Aetherloom": {
       "repository": "kaldigo/FFXIVAetherloom",
       "candidate": "https://github.com/kaldigo/FFXIVAetherloom/releases/download/testing-v0.1.0.73/testing-release.json"

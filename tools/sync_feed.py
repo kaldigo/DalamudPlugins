@@ -6,6 +6,7 @@ import re
 import urllib.request
 from urllib.parse import urlparse
 import tempfile
+import zipfile
 from release_tools import validate_package
 from testing_channels import compose_channels, validate_config, refresh_followed_sources
 
@@ -58,6 +59,7 @@ def prevent_downgrades(previous, incoming):
 
 
 def verify_publication(entry, policy):
+    validate_channel(entry, policy)
     url = urlparse(entry['DownloadLinkInstall'])
     parts = url.path.split('/')
     repo = policy['repository']
@@ -73,6 +75,15 @@ def verify_publication(entry, policy):
                 (folder / name).write_bytes(response.read())
         (folder / 'pluginmaster.json').write_text(json.dumps([entry]), encoding='utf-8')
         validate_package(folder, dict(repo=repo, tag=tag, version=entry['AssemblyVersion'], internal_name=entry['InternalName']))
+        if policy.get('channel') == 'stable':
+            with zipfile.ZipFile(folder / (entry['InternalName'] + '.zip')) as archive:
+                validate_channel(json.loads(archive.read(entry['InternalName'] + '.json')), policy)
+
+
+def validate_channel(entry, policy):
+    if policy.get('channel') == 'stable' and (entry.get('IsTestingExclusive')
+            or any(field in entry for field in ['TestingAssemblyVersion','TestingDalamudApiLevel'])):
+        raise ValueError('Stable source must provide a normal-install manifest without testing overrides')
 
 
 def validate_policies(policies, expected):
@@ -80,6 +91,9 @@ def validate_policies(policies, expected):
     if set(policies) != expected or any(item.get('mode') not in modes for item in policies.values()):
         raise ValueError('Every configured plugin must have an explicit release policy')
     for name, policy in policies.items():
+        if name == 'AetherSync' and policy['mode'] != 'testing-only' and (
+                policy.get('repository') != 'kaldigo/AetherSync' or policy.get('channel') != 'stable'):
+            raise ValueError('AetherSync stable publication must use its explicitly approved source and channel')
         if policy['mode'] == 'testing-only' and (name, policy.get('repository')) not in {
                 ('RotationSolver', 'kaldigo/RotationSolverReborn'),
                 ('XivSyncManager', 'kaldigo/xiv-sync-manager'),
@@ -124,6 +138,7 @@ def main():
     if not expected.issubset(found) or not found.issubset(expected | exclusive):
         raise ValueError('Combined feed does not match the configured plugin list')
     for entry in feed:
+        validate_channel(entry, policies[entry['InternalName']])
         if entry['InternalName'] in exclusive and not entry.get('IsTestingExclusive'):
             raise ValueError('Testing-only plugin must not advertise a stable channel')
     feed.sort(key=lambda entry: entry['Name'].casefold())
@@ -137,6 +152,8 @@ def main():
                 verify_publication(entry, policy)
         refresh_followed_sources(testing)
         feed = compose_channels(feed, testing)
+        for entry in feed:
+            validate_channel(entry, policies[entry['InternalName']])
         validate(feed)
         feed.sort(key=lambda entry: entry['Name'].casefold())
         # Validate stable sources and any advertised testing assets before atomic publication.
