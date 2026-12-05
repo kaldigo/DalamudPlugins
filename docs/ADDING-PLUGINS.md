@@ -52,7 +52,9 @@ No cross-repository personal access token is required. The central feed refresh
 reads public source feeds and verifies new automatically released archives and
 checksums before advertising them. It rejects version downgrades.
 
-The shared publisher currently preserves development-preview distribution.
+The shared publisher defaults to development-preview distribution. Its optional
+`prerelease: false` input publishes a stable GitHub release after explicit owner
+authorization; consumers must pin the reviewed action version.
 Promoting a plugin to a stable channel is an explicit reviewed publishing change.
 Enabling automatic publication for a new plugin also requires a reviewed source
 workflow; adding a feed entry by itself does not authorise arbitrary source builds.
@@ -75,12 +77,17 @@ Its v-prefixed pluginmaster.json release assets remain testing-exclusive. No sta
 source or stable promotion is authorized. Other integrations and conflicting updates
 remain manual review items in the fork, not upstream contribution PRs.
 
-AetherSync is an owner-approved testing-only rebrand of LightlessClient. The owner
-explicitly authorized automatic upstream stable source and dependency updates,
+AetherSync is an owner-approved stable rebrand of LightlessClient. The owner
+explicitly promoted its distribution on 2026-12-05 and authorized automatic
+upstream stable source and dependency updates,
 rather than the default documentation-only merge policy. Its workflow preserves
 upstream history and the wire API, generates the isolated client identity, tests
 transformation boundaries, and uses pinned shared immutable release actions. Merge
 conflicts, changed transformation contexts or failed builds stop publication. This
 exception applies only to kaldigo/AetherSync. Central registration follows its
-verified immutable v-prefixed source releases and never promotes them to stable.
+verified immutable v-prefixed stable source releases through `sources.json`.
+Its feed and packaged manifest must both permit normal installation. Automatic
+upstream updates remain authorized and continue in the stable channel. The
+internal source branch remains named `testing`; installation does not require
+Dalamud testing mode. XivSyncManager remains testing-only.
 Native in-game coexistence acceptance remains explicit and cannot be proven by CI.

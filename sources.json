@@ -58,5 +58,11 @@
     "plugins": [
       "Stylist"
     ]
+  },
+  {
+    "url": "https://raw.githubusercontent.com/kaldigo/AetherSync/testing/pluginmaster.json",
+    "plugins": [
+      "AetherSync"
+    ]
   }
 ]

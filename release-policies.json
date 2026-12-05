@@ -87,13 +87,14 @@
     "versioning": "four-part-incrementing-revision"
   },
   "AetherSync": {
-    "mode": "testing-only",
+    "mode": "routine-auto-release",
     "repository": "kaldigo/AetherSync",
     "workflow": "aethersync.yml",
     "branch": "testing",
-    "publication": "verified-immutable-testing-tag",
+    "publication": "verified-immutable-stable-tag",
     "upstream": "https://git.lightless-sync.org/Lightless-Sync/LightlessClient",
     "automation": "owner-approved-automatic-rebrand",
-    "versioning": "four-part-incrementing-revision"
+    "versioning": "four-part-incrementing-revision",
+    "channel": "stable"
   }
 }
