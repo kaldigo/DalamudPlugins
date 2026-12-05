@@ -28,7 +28,7 @@
       "repository": "kaldigo/AetherSync",
       "testing_only": true,
       "follow_source_feed": "https://raw.githubusercontent.com/kaldigo/AetherSync/testing/pluginmaster.json",
-      "candidate": "https://github.com/kaldigo/AetherSync/releases/download/v3.3.3.1/pluginmaster.json"
+      "candidate": "https://github.com/kaldigo/AetherSync/releases/download/v3.3.3.2/pluginmaster.json"
     }
   }
 }
