@@ -47,9 +47,9 @@
     "IconUrl": "https://raw.githubusercontent.com/kaldigo/FFXIVAetherform/v0.4.0.37/assets/icon.png",
     "DownloadLinkInstall": "https://github.com/kaldigo/FFXIVAetherform/releases/download/v0.4.0.37/Aetherform.zip",
     "DownloadLinkUpdate": "https://github.com/kaldigo/FFXIVAetherform/releases/download/v0.4.0.37/Aetherform.zip",
-    "DownloadLinkTesting": "https://github.com/kaldigo/FFXIVAetherform/releases/download/testing-v0.4.0.63/Aetherform.zip",
+    "DownloadLinkTesting": "https://github.com/kaldigo/FFXIVAetherform/releases/download/testing-v0.4.0.64/Aetherform.zip",
     "Changelog": "Adds the custom-fit catalog with approved draped White Moonfire Happi and Summer Sunset Beach Cover-up meshes for all four breast sizes and both lower-body sizes. Finished fits select the reviewed size directly, preserve mod options/tabs and cache in the background. Rules and reference-mesh variants remain supported; mismatched bodies safely use the normal resolver.",
-    "TestingAssemblyVersion": "0.4.0.63",
+    "TestingAssemblyVersion": "0.4.0.64",
     "TestingDalamudApiLevel": 15
   },
   {
@@ -71,8 +71,8 @@
     "Changelog": "## Favourite design item references\n\nExpose the gear used by starred wardrobe designs to Steward so it can keep a smaller collection.\n\nAdd optional ownership allowances for marketable gear and gear from completed source duties. Both default off. Persist duty completion per character and map direct drops and loot-coffer contents without inferring token purchases or augmented variants. Keep physical missing-gear exports unchanged.",
     "DownloadLinkInstall": "https://github.com/kaldigo/FFXIVAetherloom/releases/download/v0.1.0.69/Aetherloom.zip",
     "DownloadLinkUpdate": "https://github.com/kaldigo/FFXIVAetherloom/releases/download/v0.1.0.69/Aetherloom.zip",
-    "DownloadLinkTesting": "https://github.com/kaldigo/FFXIVAetherloom/releases/download/testing-v0.1.0.74/Aetherloom.zip",
-    "TestingAssemblyVersion": "0.1.0.74",
+    "DownloadLinkTesting": "https://github.com/kaldigo/FFXIVAetherloom/releases/download/testing-v0.1.0.75/Aetherloom.zip",
+    "TestingAssemblyVersion": "0.1.0.75",
     "TestingDalamudApiLevel": 15
   },
   {
