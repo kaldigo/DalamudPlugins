@@ -71,7 +71,9 @@
     "Changelog": "Add optional ownership allowances for marketable gear and gear from completed source duties. Both default off. Persist duty completion per character and map direct drops and loot-coffer contents without inferring token purchases or augmented variants. Keep physical missing-gear exports unchanged.",
     "DownloadLinkInstall": "https://github.com/kaldigo/FFXIVAetherloom/releases/download/v0.1.0.68/Aetherloom.zip",
     "DownloadLinkUpdate": "https://github.com/kaldigo/FFXIVAetherloom/releases/download/v0.1.0.68/Aetherloom.zip",
-    "DownloadLinkTesting": "https://github.com/kaldigo/FFXIVAetherloom/releases/download/v0.1.0.68/Aetherloom.zip"
+    "DownloadLinkTesting": "https://github.com/kaldigo/FFXIVAetherloom/releases/download/testing-v0.1.0.69/Aetherloom.zip",
+    "TestingAssemblyVersion": "0.1.0.69",
+    "TestingDalamudApiLevel": 15
   },
   {
     "Author": "kaldigo; Lightless Team",
