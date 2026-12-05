@@ -71,8 +71,8 @@
     "Changelog": "## Favourite design item references\n\nExpose the gear used by starred wardrobe designs to Steward so it can keep a smaller collection.\n\nAdd optional ownership allowances for marketable gear and gear from completed source duties. Both default off. Persist duty completion per character and map direct drops and loot-coffer contents without inferring token purchases or augmented variants. Keep physical missing-gear exports unchanged.",
     "DownloadLinkInstall": "https://github.com/kaldigo/FFXIVAetherloom/releases/download/v0.1.0.69/Aetherloom.zip",
     "DownloadLinkUpdate": "https://github.com/kaldigo/FFXIVAetherloom/releases/download/v0.1.0.69/Aetherloom.zip",
-    "DownloadLinkTesting": "https://github.com/kaldigo/FFXIVAetherloom/releases/download/testing-v0.1.0.75/Aetherloom.zip",
-    "TestingAssemblyVersion": "0.1.0.75",
+    "DownloadLinkTesting": "https://github.com/kaldigo/FFXIVAetherloom/releases/download/testing-v0.1.0.76/Aetherloom.zip",
+    "TestingAssemblyVersion": "0.1.0.76",
     "TestingDalamudApiLevel": 15
   },
   {
