@@ -8,7 +8,7 @@ from urllib.parse import urlparse
 import tempfile
 import zipfile
 from release_tools import validate_package
-from testing_channels import compose_channels, validate_config, refresh_followed_sources
+from testing_channels import compose_channels, validate_config, refresh_followed_sources, version as channel_version
 
 ROOT = Path(__file__).resolve().parents[1]
 REQUIRED = ['InternalName', 'Name', 'Author', 'AssemblyVersion', 'DalamudApiLevel',
@@ -86,6 +86,28 @@ def validate_channel(entry, policy):
         raise ValueError('Stable source must provide a normal-install manifest without testing overrides')
 
 
+def validate_advertised_channel(entry, policy, registration):
+    # Source feeds remain subject to validate_channel. Only the composed public
+    # feed can carry a separately registered, newer opt-in candidate.
+    if policy.get('channel') != 'stable' or not any(field in entry for field in ['TestingAssemblyVersion', 'TestingDalamudApiLevel']):
+        validate_channel(entry, policy)
+        return
+    if not registration or registration.get('testing_only') or registration.get('repository') != policy.get('repository'):
+        raise ValueError('Stable entry testing override requires its own candidate registration')
+    candidate = registration.get('candidate', '')
+    base = candidate.rsplit('/', 1)[0]
+    match = re.fullmatch(re.escape('https://github.com/' + policy['repository']) + r'/releases/download/testing-v(\d+\.\d+\.\d+\.\d+)', base)
+    if not match or not candidate.endswith('/testing-release.json'):
+        raise ValueError('Stable entry testing override must use an immutable testing candidate')
+    if entry.get('TestingAssemblyVersion') != match[1] or channel_version(match[1]) <= channel_version(entry['AssemblyVersion']):
+        raise ValueError('Advertised testing version must match its registration and be newer than stable')
+    if not isinstance(entry.get('TestingDalamudApiLevel'), int) or entry['TestingDalamudApiLevel'] < 1:
+        raise ValueError('Invalid advertised testing API')
+    if entry.get('DownloadLinkTesting') != base + '/' + entry['InternalName'] + '.zip':
+        raise ValueError('Advertised testing download differs from its registration')
+    validate_channel({key: value for key, value in entry.items() if key not in ['TestingAssemblyVersion', 'TestingDalamudApiLevel']}, policy)
+
+
 def validate_policies(policies, expected):
     modes = {'source-managed', 'reviewed-source-release', 'routine-auto-release', 'testing-only'}
     if set(policies) != expected or any(item.get('mode') not in modes for item in policies.values()):
@@ -138,7 +160,10 @@ def main():
     if not expected.issubset(found) or not found.issubset(expected | exclusive):
         raise ValueError('Combined feed does not match the configured plugin list')
     for entry in feed:
-        validate_channel(entry, policies[entry['InternalName']])
+        if args.check:
+            validate_advertised_channel(entry, policies[entry['InternalName']], testing['plugins'].get(entry['InternalName']))
+        else:
+            validate_channel(entry, policies[entry['InternalName']])
         if entry['InternalName'] in exclusive and not entry.get('IsTestingExclusive'):
             raise ValueError('Testing-only plugin must not advertise a stable channel')
     feed.sort(key=lambda entry: entry['Name'].casefold())
@@ -153,7 +178,7 @@ def main():
         refresh_followed_sources(testing)
         feed = compose_channels(feed, testing)
         for entry in feed:
-            validate_channel(entry, policies[entry['InternalName']])
+            validate_advertised_channel(entry, policies[entry['InternalName']], testing['plugins'].get(entry['InternalName']))
         validate(feed)
         feed.sort(key=lambda entry: entry['Name'].casefold())
         # Validate stable sources and any advertised testing assets before atomic publication.

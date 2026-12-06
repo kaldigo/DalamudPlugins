@@ -23,6 +23,10 @@
     "Aetherloom": {
       "repository": "kaldigo/FFXIVAetherloom",
       "candidate": "https://github.com/kaldigo/FFXIVAetherloom/releases/download/testing-v0.1.0.81/testing-release.json"
+    },
+    "Aetherform": {
+      "repository": "kaldigo/FFXIVAetherform",
+      "candidate": "https://github.com/kaldigo/FFXIVAetherform/releases/download/testing-v0.4.0.71/testing-release.json"
     }
   }
 }
