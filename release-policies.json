@@ -2,7 +2,7 @@
   "Aetherloom": {
     "mode": "reviewed-source-release",
     "repository": "kaldigo/FFXIVAetherloom",
-    "channel": "preview",
+    "channel": "stable",
     "workflow": "release-fork.yml",
     "versioning": "four-part-incrementing-revision"
   },
