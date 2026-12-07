@@ -74,9 +74,14 @@ def overlay(stable, candidates):
 
 def fetch(url):
     request = urllib.request.Request(url, headers={'User-Agent': 'kaldigo-DalamudPlugins-testing'})
+    # Aetherform embeds the verified overlay catalogue; keep its larger package
+    # bounded without raising the limit for other plugins or manifest files.
+    limit = 128 * 1024 * 1024
+    if url.startswith('https://github.com/kaldigo/FFXIVAetherform/releases/download/testing-v') and url.endswith('/Aetherform.zip'):
+        limit = 256 * 1024 * 1024
     with urllib.request.urlopen(request, timeout=45) as response:
-        data = response.read(128 * 1024 * 1024 + 1)
-    if len(data) > 128 * 1024 * 1024:
+        data = response.read(limit + 1)
+    if len(data) > limit:
         raise ValueError('Unexpected artifact size')
     return data
 

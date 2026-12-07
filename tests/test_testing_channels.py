@@ -6,12 +6,25 @@ from pathlib import Path
 import sys
 import unittest
 import zipfile
+from unittest.mock import MagicMock, patch
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'tools'))
-from testing_channels import overlay, validate_config, verify_candidate, compose_channels, refresh_followed_sources
+from testing_channels import overlay, validate_config, verify_candidate, compose_channels, refresh_followed_sources, fetch
 
 
 class TestingCompositionTests(unittest.TestCase):
+    def test_only_aetherform_archive_has_the_larger_bounded_download(self):
+        base='https://github.com/kaldigo/FFXIVAetherform/releases/download/testing-v0.4.0.73/'
+        response=MagicMock();response.read.return_value=b'fixture'
+        with patch('testing_channels.urllib.request.urlopen') as opening:
+            opening.return_value.__enter__.return_value=response
+            for url,mb in [(base+'Aetherform.zip',256),(base+'testing-release.json',128),(base.replace('FFXIVAetherform','FFXIVAccord')+'Aetherform.zip',128)]:
+                self.assertEqual(fetch(url),b'fixture');response.read.assert_called_with(mb*1024*1024+1)
+            class Oversized(bytes):
+                def __len__(self):return 256*1024*1024+1
+            response.read.return_value=Oversized()
+            with self.assertRaises(ValueError):fetch(base+'Aetherform.zip')
+
     def setUp(self):
         self.stable = [dict(InternalName='Accord', AssemblyVersion='1.0.0.0',
                             DownloadLinkInstall='stable-install', DownloadLinkUpdate='stable-update',
