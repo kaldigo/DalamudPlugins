@@ -47,9 +47,9 @@
     "IconUrl": "https://raw.githubusercontent.com/kaldigo/FFXIVAetherform/v0.4.0.77/assets/icon.png",
     "DownloadLinkInstall": "https://github.com/kaldigo/FFXIVAetherform/releases/download/v0.4.0.77/Aetherform.zip",
     "DownloadLinkUpdate": "https://github.com/kaldigo/FFXIVAetherform/releases/download/v0.4.0.77/Aetherform.zip",
-    "DownloadLinkTesting": "https://github.com/kaldigo/FFXIVAetherform/releases/download/testing-v0.4.0.82/Aetherform.zip",
+    "DownloadLinkTesting": "https://github.com/kaldigo/FFXIVAetherform/releases/download/testing-v0.4.0.83/Aetherform.zip",
     "Changelog": "Adds native tails and ears plus reusable shader/texture overlays with all fifteen JxT packs, colour presets and independent custom inks. Includes the Aetherloom-style overlay editor, shared Kitty/Wolfy palettes and the skin/body-hair material routing fix. Removes standalone Aethertuft/Aetherstripe linking and management; saved legacy keys cannot re-enable mods, and existing standalone mod states are preserved. Preserves native ordered Aetherloom overlay lists, disabled selections and remembered colours. Retains the validated refit runtime and body features. In-game visual confirmation remains separate from artifact and regression checks.",
-    "TestingAssemblyVersion": "0.4.0.82",
+    "TestingAssemblyVersion": "0.4.0.83",
     "TestingDalamudApiLevel": 15
   },
   {
