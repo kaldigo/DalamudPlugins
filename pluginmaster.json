@@ -293,35 +293,5 @@
     "DownloadLinkInstall": "https://github.com/kaldigo/WrathCombo/releases/download/v1.0.4.91/WrathCombo.zip",
     "DownloadLinkUpdate": "https://github.com/kaldigo/WrathCombo/releases/download/v1.0.4.91/WrathCombo.zip",
     "DownloadLinkTesting": "https://github.com/kaldigo/WrathCombo/releases/download/v1.0.4.91/WrathCombo.zip"
-  },
-  {
-    "Author": "XIV Sync Manager contributors",
-    "Name": "XIV Sync Manager (AetherSync testing fork)",
-    "InternalName": "XivSyncManager",
-    "AssemblyVersion": "0.1.1.3",
-    "Description": "Alpha test release for in-game evaluation. Remember duplicate characters across Lightless Sync, Snowcloak, PlayerSync, and AetherSync. Pause individual characters, reorder service priority, and choose from twelve themes in one window.",
-    "ApplicableVersion": "any",
-    "RepoUrl": "https://github.com/kaldigo/xiv-sync-manager",
-    "Tags": [
-      "sync",
-      "mods",
-      "management",
-      "alpha"
-    ],
-    "DalamudApiLevel": 15,
-    "LoadRequiredState": 0,
-    "LoadSync": false,
-    "CanUnloadAsync": false,
-    "LoadPriority": 0,
-    "Punchline": "Alpha test: manage overlapping syncs and pause individual players.",
-    "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://github.com/kaldigo/xiv-sync-manager/releases/download/v0.1.1.3/XivSyncManager.zip",
-    "DownloadLinkUpdate": "https://github.com/kaldigo/xiv-sync-manager/releases/download/v0.1.1.3/XivSyncManager.zip",
-    "DownloadLinkTesting": "https://github.com/kaldigo/xiv-sync-manager/releases/download/v0.1.1.3/XivSyncManager.zip",
-    "IsTestingExclusive": true,
-    "IconUrl": "https://raw.githubusercontent.com/kaldigo/xiv-sync-manager/testing/assets/icon.png",
-    "Changelog": "Testing fork: replaces Honse Farm integration with independent AetherSync priority, fallback, media, connection, profile and syncshell support. Existing official Lightless, Snowcloak and PlayerSync routes remain separate. Native in-game acceptance remains pending.",
-    "TestingAssemblyVersion": "0.1.1.3",
-    "TestingDalamudApiLevel": 15
   }
 ]
