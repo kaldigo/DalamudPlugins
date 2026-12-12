@@ -71,8 +71,8 @@
     "Changelog": "Fix missing completed-duty eligibility for Mistwake armour and accessories, including the Cloak of Scouting. Add reviewed loot mappings validated against exact game item and duty identities so upstream data gaps cannot erase them on refresh. Items qualify only with Completed duty drops enabled and Mistwake completed.",
     "DownloadLinkInstall": "https://github.com/kaldigo/FFXIVAetherloom/releases/download/v0.1.0.84/Aetherloom.zip",
     "DownloadLinkUpdate": "https://github.com/kaldigo/FFXIVAetherloom/releases/download/v0.1.0.84/Aetherloom.zip",
-    "DownloadLinkTesting": "https://github.com/kaldigo/FFXIVAetherloom/releases/download/testing-v0.1.0.90/Aetherloom.zip",
-    "TestingAssemblyVersion": "0.1.0.90",
+    "DownloadLinkTesting": "https://github.com/kaldigo/FFXIVAetherloom/releases/download/testing-v0.1.0.91/Aetherloom.zip",
+    "TestingAssemblyVersion": "0.1.0.91",
     "TestingDalamudApiLevel": 15
   },
   {
