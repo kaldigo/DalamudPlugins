@@ -47,9 +47,9 @@
     "IconUrl": "https://raw.githubusercontent.com/kaldigo/FFXIVAetherform/v0.4.0.78/assets/icon.png",
     "DownloadLinkInstall": "https://github.com/kaldigo/FFXIVAetherform/releases/download/v0.4.0.78/Aetherform.zip",
     "DownloadLinkUpdate": "https://github.com/kaldigo/FFXIVAetherform/releases/download/v0.4.0.78/Aetherform.zip",
-    "DownloadLinkTesting": "https://github.com/kaldigo/FFXIVAetherform/releases/download/testing-v0.4.0.96/Aetherform.zip",
+    "DownloadLinkTesting": "https://github.com/kaldigo/FFXIVAetherform/releases/download/testing-v0.4.0.95/Aetherform.zip",
     "Changelog": "Adds native tails and ears plus reusable shader/texture overlays with all fifteen JxT packs, colour presets and independent custom inks. Includes the Aetherloom-style overlay editor, shared Kitty/Wolfy palettes and the skin/body-hair material routing fix. Removes standalone Aethertuft/Aetherstripe linking and management; saved legacy keys cannot re-enable mods, and existing standalone mod states are preserved. Preserves native ordered Aetherloom overlay lists, disabled selections and remembered colours. Retains the validated refit runtime and body features. In-game visual confirmation remains separate from artifact and regression checks.",
-    "TestingAssemblyVersion": "0.4.0.96",
+    "TestingAssemblyVersion": "0.4.0.95",
     "TestingDalamudApiLevel": 15
   },
   {
@@ -272,7 +272,7 @@
     "Author": "kaldigo; based on Team Wrath's Wrath Combo",
     "Name": "Wrath Combo",
     "InternalName": "WrathCombo",
-    "AssemblyVersion": "1.0.4.94",
+    "AssemblyVersion": "1.0.4.95",
     "Description": "Wrath rotation engine fork with configurable continuation, targeting and support functionality. Configured independently or through its settings API. Accord-compatible build. Replaces stock Wrath Combo; remove the legacy WrathFork installation before loading.",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/kaldigo/WrathCombo",
@@ -290,9 +290,9 @@
     "Punchline": "Configurable Wrath rotation engine and settings API.",
     "AcceptsFeedback": true,
     "Changelog": "Validated source update. Development preview; native acceptance remains separate.",
-    "DownloadLinkInstall": "https://github.com/kaldigo/WrathCombo/releases/download/v1.0.4.94/WrathCombo.zip",
-    "DownloadLinkUpdate": "https://github.com/kaldigo/WrathCombo/releases/download/v1.0.4.94/WrathCombo.zip",
-    "DownloadLinkTesting": "https://github.com/kaldigo/WrathCombo/releases/download/v1.0.4.94/WrathCombo.zip"
+    "DownloadLinkInstall": "https://github.com/kaldigo/WrathCombo/releases/download/v1.0.4.95/WrathCombo.zip",
+    "DownloadLinkUpdate": "https://github.com/kaldigo/WrathCombo/releases/download/v1.0.4.95/WrathCombo.zip",
+    "DownloadLinkTesting": "https://github.com/kaldigo/WrathCombo/releases/download/v1.0.4.95/WrathCombo.zip"
   },
   {
     "Author": "XIV Sync Manager contributors",
