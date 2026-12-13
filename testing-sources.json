@@ -22,11 +22,11 @@
     },
     "Aetherloom": {
       "repository": "kaldigo/FFXIVAetherloom",
-      "candidate": "https://github.com/kaldigo/FFXIVAetherloom/releases/download/testing-v0.1.0.94/testing-release.json"
+      "candidate": "https://github.com/kaldigo/FFXIVAetherloom/releases/download/testing-v0.1.0.95/testing-release.json"
     },
     "Aetherform": {
       "repository": "kaldigo/FFXIVAetherform",
-      "candidate": "https://github.com/kaldigo/FFXIVAetherform/releases/download/testing-v0.4.0.110/testing-release.json"
+      "candidate": "https://github.com/kaldigo/FFXIVAetherform/releases/download/testing-v0.4.0.111/testing-release.json"
     }
   }
 }
