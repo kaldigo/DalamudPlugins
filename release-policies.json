@@ -1,4 +1,14 @@
 {
+  "ExplorersIceboxPlus": {
+    "mode": "routine-auto-release",
+    "repository": "kaldigo/ExplorersIceboxPlus",
+    "channel": "stable",
+    "workflow": "release-fork.yml",
+    "branch": "main",
+    "upstream": "LeontopodiumNivale14/Explorers-Icebox",
+    "automation": "routine-documentation-only",
+    "versioning": "four-part-incrementing-revision"
+  },
   "Aetherloom": {
     "mode": "reviewed-source-release",
     "repository": "kaldigo/FFXIVAetherloom",

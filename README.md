@@ -24,10 +24,14 @@ plugins retain their identities and configuration; reinstalling is unnecessary.
 | Accord | Intent settings and matching hotbar layouts | [FFXIVAccord](https://github.com/kaldigo/FFXIVAccord) |
 | Wrath Combo | Accord-compatible rotation engine fork | [WrathCombo](https://github.com/kaldigo/WrathCombo) |
 | ExpandedHotbars Plus | Additional hotbars, with optional close after click or keybind use | [ExpandedHotbars](https://github.com/kaldigo/ExpandedHotbars) |
+| Explorer’s Icebox Plus | Island Sanctuary gathering for stockpiles and rank progression | [ExplorersIceboxPlus](https://github.com/kaldigo/ExplorersIceboxPlus) |
 | AutoRetainer | Original identity and workflows, with optional Steward item-policy integration | [AutoRetainer](https://github.com/kaldigo/AutoRetainer) |
 | Steward | Collection protection, exclusions, sale rules and inventory decisions for the AutoRetainer fork | [FFXIVSteward](https://github.com/kaldigo/FFXIVSteward) |
 | Questionable | Quest automation with isolated BossMod Reborn support and upstream route updates | [Questionable](https://github.com/kaldigo/Questionable) |
 | Stylist | Gear updates with optional sorting of gearset items into the armory chest and unused gear into inventory | [Stylist](https://github.com/kaldigo/Stylist) |
+
+Explorer’s Icebox Plus requires vnavmesh. Disable the [original Icebox](https://github.com/LeontopodiumNivale14/Explorers-Icebox)
+before enabling Plus because they share `/icebox`. Settings are separate.
 
 ExpandedHotbars Plus is based on [MidoriKami's plugin](https://github.com/MidoriKami/ExpandedHotbars).
 Search for **ExpandedHotbars Plus** in the installer. It uses the separate identity

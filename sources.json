@@ -1,5 +1,11 @@
 [
   {
+    "url": "https://raw.githubusercontent.com/kaldigo/ExplorersIceboxPlus/main/pluginmaster.json",
+    "plugins": [
+      "ExplorersIceboxPlus"
+    ]
+  },
+  {
     "url": "https://raw.githubusercontent.com/kaldigo/FFXIVAetherform/main/pluginmaster.json",
     "plugins": [
       "Aetherform"
