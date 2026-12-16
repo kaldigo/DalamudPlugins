@@ -3,7 +3,7 @@
     "Author": "kaldigo",
     "Name": "Accord",
     "InternalName": "Accord",
-    "AssemblyVersion": "0.2.15.59",
+    "AssemblyVersion": "0.2.15.61",
     "Description": "Configures the compatible Wrathful Combo engine through its settings API and manages static/live hotbars. Includes compact PvE/PvP layouts, three-bar manual logout fallback with login restoration, and automatic Sprint conversion on active hotbars. Development preview.",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/kaldigo/FFXIVAccord",
@@ -22,9 +22,9 @@
     "Punchline": "Reviewed intent settings and matching hotbars.",
     "AcceptsFeedback": true,
     "Changelog": "Validated source update. Development preview; native acceptance remains separate.",
-    "DownloadLinkInstall": "https://github.com/kaldigo/FFXIVAccord/releases/download/v0.2.15.59/Accord.zip",
-    "DownloadLinkUpdate": "https://github.com/kaldigo/FFXIVAccord/releases/download/v0.2.15.59/Accord.zip",
-    "DownloadLinkTesting": "https://github.com/kaldigo/FFXIVAccord/releases/download/v0.2.15.59/Accord.zip"
+    "DownloadLinkInstall": "https://github.com/kaldigo/FFXIVAccord/releases/download/v0.2.15.61/Accord.zip",
+    "DownloadLinkUpdate": "https://github.com/kaldigo/FFXIVAccord/releases/download/v0.2.15.61/Accord.zip",
+    "DownloadLinkTesting": "https://github.com/kaldigo/FFXIVAccord/releases/download/v0.2.15.61/Accord.zip"
   },
   {
     "Author": "kaldigo",
@@ -47,9 +47,9 @@
     "IconUrl": "https://raw.githubusercontent.com/kaldigo/FFXIVAetherform/v0.4.0.102/assets/icon.png",
     "DownloadLinkInstall": "https://github.com/kaldigo/FFXIVAetherform/releases/download/v0.4.0.102/Aetherform.zip",
     "DownloadLinkUpdate": "https://github.com/kaldigo/FFXIVAetherform/releases/download/v0.4.0.102/Aetherform.zip",
-    "DownloadLinkTesting": "https://github.com/kaldigo/FFXIVAetherform/releases/download/testing-v0.4.0.128/Aetherform.zip",
+    "DownloadLinkTesting": "https://github.com/kaldigo/FFXIVAetherform/releases/download/testing-v0.4.0.129/Aetherform.zip",
     "Changelog": "Adds native tails and ears plus reusable shader/texture overlays with all fifteen JxT packs, colour presets and independent custom inks. Includes the Aetherloom-style overlay editor, shared Kitty/Wolfy palettes and the skin/body-hair material routing fix. Removes standalone Aethertuft/Aetherstripe linking and management; saved legacy keys cannot re-enable mods, and existing standalone mod states are preserved. Preserves native ordered Aetherloom overlay lists, disabled selections and remembered colours. Retains the validated refit runtime and body features. In-game visual confirmation remains separate from artifact and regression checks.",
-    "TestingAssemblyVersion": "0.4.0.128",
+    "TestingAssemblyVersion": "0.4.0.129",
     "TestingDalamudApiLevel": 15
   },
   {
@@ -142,6 +142,33 @@
     "DownloadLinkInstall": "https://github.com/kaldigo/AutoRetainer/releases/download/v4.6.3.46/AutoRetainer.zip",
     "DownloadLinkUpdate": "https://github.com/kaldigo/AutoRetainer/releases/download/v4.6.3.46/AutoRetainer.zip",
     "DownloadLinkTesting": "https://github.com/kaldigo/AutoRetainer/releases/download/v4.6.3.46/AutoRetainer.zip"
+  },
+  {
+    "Author": "kawaii, NightmareXIV, Wah",
+    "Name": "Avarice",
+    "InternalName": "Avarice",
+    "AssemblyVersion": "2.2.0.16",
+    "Description": "Positional feedback with pixel perfect rear/flank tracking, range indicators, and more.",
+    "ApplicableVersion": "any",
+    "RepoUrl": "https://github.com/kaldigo/Avarice",
+    "Tags": [
+      "combat"
+    ],
+    "DalamudApiLevel": 15,
+    "LoadRequiredState": 0,
+    "LoadSync": false,
+    "CanUnloadAsync": false,
+    "LoadPriority": 0,
+    "IconUrl": "https://raw.githubusercontent.com/kaldigo/Avarice/v2.2.0.16/Assets/avarice_icon.png",
+    "Punchline": "Positional feedback with pixel perfect rear/flank tracking, range indicators, and more.",
+    "AcceptsFeedback": true,
+    "IsTestingExclusive": true,
+    "TestingAssemblyVersion": "2.2.0.16",
+    "TestingDalamudApiLevel": 15,
+    "Changelog": "Validated source update. Development preview; native acceptance remains separate.",
+    "DownloadLinkInstall": "https://github.com/kaldigo/Avarice/releases/download/v2.2.0.16/Avarice.zip",
+    "DownloadLinkUpdate": "https://github.com/kaldigo/Avarice/releases/download/v2.2.0.16/Avarice.zip",
+    "DownloadLinkTesting": "https://github.com/kaldigo/Avarice/releases/download/v2.2.0.16/Avarice.zip"
   },
   {
     "Author": "kaldigo; based on MidoriKami's ExpandedHotbars",
@@ -299,7 +326,7 @@
     "Author": "kaldigo; based on Team Wrath's Wrath Combo",
     "Name": "Wrath Combo",
     "InternalName": "WrathCombo",
-    "AssemblyVersion": "1.0.4.105",
+    "AssemblyVersion": "1.0.4.109",
     "Description": "Wrath rotation engine fork with configurable continuation, targeting and support functionality. Configured independently or through its settings API. Accord-compatible build. Replaces stock Wrath Combo; remove the legacy WrathFork installation before loading.",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/kaldigo/WrathCombo",
@@ -317,9 +344,9 @@
     "Punchline": "Configurable Wrath rotation engine and settings API.",
     "AcceptsFeedback": true,
     "Changelog": "Validated source update. Development preview; native acceptance remains separate.",
-    "DownloadLinkInstall": "https://github.com/kaldigo/WrathCombo/releases/download/v1.0.4.105/WrathCombo.zip",
-    "DownloadLinkUpdate": "https://github.com/kaldigo/WrathCombo/releases/download/v1.0.4.105/WrathCombo.zip",
-    "DownloadLinkTesting": "https://github.com/kaldigo/WrathCombo/releases/download/v1.0.4.105/WrathCombo.zip"
+    "DownloadLinkInstall": "https://github.com/kaldigo/WrathCombo/releases/download/v1.0.4.109/WrathCombo.zip",
+    "DownloadLinkUpdate": "https://github.com/kaldigo/WrathCombo/releases/download/v1.0.4.109/WrathCombo.zip",
+    "DownloadLinkTesting": "https://github.com/kaldigo/WrathCombo/releases/download/v1.0.4.109/WrathCombo.zip"
   },
   {
     "Author": "XIV Sync Manager contributors",
