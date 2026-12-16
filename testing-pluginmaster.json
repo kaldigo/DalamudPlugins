@@ -47,9 +47,9 @@
     "IconUrl": "https://raw.githubusercontent.com/kaldigo/FFXIVAetherform/v0.4.0.102/assets/icon.png",
     "DownloadLinkInstall": "https://github.com/kaldigo/FFXIVAetherform/releases/download/v0.4.0.102/Aetherform.zip",
     "DownloadLinkUpdate": "https://github.com/kaldigo/FFXIVAetherform/releases/download/v0.4.0.102/Aetherform.zip",
-    "DownloadLinkTesting": "https://github.com/kaldigo/FFXIVAetherform/releases/download/testing-v0.4.0.118/Aetherform.zip",
+    "DownloadLinkTesting": "https://github.com/kaldigo/FFXIVAetherform/releases/download/testing-v0.4.0.125/Aetherform.zip",
     "Changelog": "Adds native tails and ears plus reusable shader/texture overlays with all fifteen JxT packs, colour presets and independent custom inks. Includes the Aetherloom-style overlay editor, shared Kitty/Wolfy palettes and the skin/body-hair material routing fix. Removes standalone Aethertuft/Aetherstripe linking and management; saved legacy keys cannot re-enable mods, and existing standalone mod states are preserved. Preserves native ordered Aetherloom overlay lists, disabled selections and remembered colours. Retains the validated refit runtime and body features. In-game visual confirmation remains separate from artifact and regression checks.",
-    "TestingAssemblyVersion": "0.4.0.118",
+    "TestingAssemblyVersion": "0.4.0.125",
     "TestingDalamudApiLevel": 15
   },
   {
@@ -71,15 +71,15 @@
     "Changelog": "Isolate wardrobe previews when Aetherform is absent. Use an owned temporary Penumbra collection containing the player\u2019s effective mod settings, priorities and selected options; copy no mod files and never link the preview identity to the live player. Refresh changed settings and clean up collections on close, failure and unload, with journal recovery after crashes. Add actual window/IPC and collection lifecycle regression checks. Native local-application and sync behavior still requires in-game confirmation.",
     "DownloadLinkInstall": "https://github.com/kaldigo/FFXIVAetherloom/releases/download/v0.1.0.92/Aetherloom.zip",
     "DownloadLinkUpdate": "https://github.com/kaldigo/FFXIVAetherloom/releases/download/v0.1.0.92/Aetherloom.zip",
-    "DownloadLinkTesting": "https://github.com/kaldigo/FFXIVAetherloom/releases/download/testing-v0.1.0.97/Aetherloom.zip",
-    "TestingAssemblyVersion": "0.1.0.97",
+    "DownloadLinkTesting": "https://github.com/kaldigo/FFXIVAetherloom/releases/download/testing-v0.1.0.99/Aetherloom.zip",
+    "TestingAssemblyVersion": "0.1.0.99",
     "TestingDalamudApiLevel": 15
   },
   {
     "Author": "kaldigo; Lightless Team",
     "Name": "AetherSync",
     "InternalName": "AetherSync",
-    "AssemblyVersion": "3.3.3.7",
+    "AssemblyVersion": "3.3.3.11",
     "Description": "A side-by-side Lightless client for the Kaldigo private server. Separate identity, configuration, commands, IPC and appearance ownership. Use /aethersync or /aethsync. Requires a personal server secret key.",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/kaldigo/AetherSync",
@@ -92,14 +92,14 @@
     "LoadSync": false,
     "CanUnloadAsync": false,
     "LoadPriority": 0,
-    "IconUrl": "https://raw.githubusercontent.com/kaldigo/AetherSync/v3.3.3.7/aethersync/assets/icon.png",
+    "IconUrl": "https://raw.githubusercontent.com/kaldigo/AetherSync/v3.3.3.11/aethersync/assets/icon.png",
     "Punchline": "Private aether synchronization alongside Lightless.",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://github.com/kaldigo/AetherSync/releases/download/v3.3.3.7/AetherSync.zip",
-    "DownloadLinkUpdate": "https://github.com/kaldigo/AetherSync/releases/download/v3.3.3.7/AetherSync.zip",
-    "DownloadLinkTesting": "https://github.com/kaldigo/AetherSync/releases/download/v3.3.3.7/AetherSync.zip",
+    "DownloadLinkInstall": "https://github.com/kaldigo/AetherSync/releases/download/v3.3.3.11/AetherSync.zip",
+    "DownloadLinkUpdate": "https://github.com/kaldigo/AetherSync/releases/download/v3.3.3.11/AetherSync.zip",
+    "DownloadLinkTesting": "https://github.com/kaldigo/AetherSync/releases/download/v3.3.3.11/AetherSync.zip",
     "IsTestingExclusive": false,
-    "Changelog": "Available through the normal plugin installation channel; testing builds are no longer required. Includes the existing XIV Sync Manager handoff, private-server defaults and AetherSync branding."
+    "Changelog": "Restores conventional appearance synchronisation and removes Aetherform-specific capture, local resource reuse and redraw handling."
   },
   {
     "Author": "kaldigo",
@@ -166,6 +166,33 @@
     "DownloadLinkInstall": "https://github.com/kaldigo/ExpandedHotbars/releases/download/v1.0.1.37/ExpandedHotbarsPlus.zip",
     "DownloadLinkUpdate": "https://github.com/kaldigo/ExpandedHotbars/releases/download/v1.0.1.37/ExpandedHotbarsPlus.zip",
     "DownloadLinkTesting": "https://github.com/kaldigo/ExpandedHotbars/releases/download/v1.0.1.37/ExpandedHotbarsPlus.zip"
+  },
+  {
+    "Author": "Ice, kaldigo",
+    "Name": "Explorer's Icebox Plus",
+    "InternalName": "ExplorersIceboxPlus",
+    "AssemblyVersion": "1.1.0.4",
+    "Description": "Plan gathering across 24 Island Sanctuary routes. Set stock targets or track building and tool requirements through rank 20. Use /icebox on your own island. Requires vnavmesh. Disable the original Explorer's Icebox first because it uses the same commands.",
+    "ApplicableVersion": "any",
+    "RepoUrl": "https://github.com/kaldigo/ExplorersIceboxPlus",
+    "Tags": [
+      "Island Sanctuary",
+      "Island",
+      "Gathering"
+    ],
+    "DalamudApiLevel": 15,
+    "LoadRequiredState": 0,
+    "LoadSync": false,
+    "CanUnloadAsync": false,
+    "LoadPriority": 0,
+    "Punchline": "Gather island materials for stockpiles and Sanctuary progression.",
+    "AcceptsFeedback": true,
+    "DownloadLinkInstall": "https://github.com/kaldigo/ExplorersIceboxPlus/releases/download/v1.1.0.4/ExplorersIceboxPlus.zip",
+    "DownloadLinkUpdate": "https://github.com/kaldigo/ExplorersIceboxPlus/releases/download/v1.1.0.4/ExplorersIceboxPlus.zip",
+    "DownloadLinkTesting": "https://github.com/kaldigo/ExplorersIceboxPlus/releases/download/v1.1.0.4/ExplorersIceboxPlus.zip",
+    "IsTestingExclusive": false,
+    "IconUrl": "https://raw.githubusercontent.com/kaldigo/ExplorersIceboxPlus/v1.1.0.4/assets/icon.png",
+    "Changelog": "Island Sanctuary stockpile and progression modes with inventory-based route selection. Disable the original Icebox before using /icebox. Live gameplay validation is pending."
   },
   {
     "Author": "the Puni.sh Quest Squad",
@@ -272,7 +299,7 @@
     "Author": "kaldigo; based on Team Wrath's Wrath Combo",
     "Name": "Wrath Combo",
     "InternalName": "WrathCombo",
-    "AssemblyVersion": "1.0.4.99",
+    "AssemblyVersion": "1.0.4.105",
     "Description": "Wrath rotation engine fork with configurable continuation, targeting and support functionality. Configured independently or through its settings API. Accord-compatible build. Replaces stock Wrath Combo; remove the legacy WrathFork installation before loading.",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/kaldigo/WrathCombo",
@@ -290,11 +317,9 @@
     "Punchline": "Configurable Wrath rotation engine and settings API.",
     "AcceptsFeedback": true,
     "Changelog": "Validated source update. Development preview; native acceptance remains separate.",
-    "DownloadLinkInstall": "https://github.com/kaldigo/WrathCombo/releases/download/v1.0.4.99/WrathCombo.zip",
-    "DownloadLinkUpdate": "https://github.com/kaldigo/WrathCombo/releases/download/v1.0.4.99/WrathCombo.zip",
-    "DownloadLinkTesting": "https://github.com/kaldigo/WrathCombo/releases/download/testing-v1.0.4.102/WrathCombo.zip",
-    "TestingAssemblyVersion": "1.0.4.102",
-    "TestingDalamudApiLevel": 15
+    "DownloadLinkInstall": "https://github.com/kaldigo/WrathCombo/releases/download/v1.0.4.105/WrathCombo.zip",
+    "DownloadLinkUpdate": "https://github.com/kaldigo/WrathCombo/releases/download/v1.0.4.105/WrathCombo.zip",
+    "DownloadLinkTesting": "https://github.com/kaldigo/WrathCombo/releases/download/v1.0.4.105/WrathCombo.zip"
   },
   {
     "Author": "XIV Sync Manager contributors",
