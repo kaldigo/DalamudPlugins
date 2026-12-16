@@ -144,6 +144,33 @@
     "DownloadLinkTesting": "https://github.com/kaldigo/AutoRetainer/releases/download/v4.6.3.46/AutoRetainer.zip"
   },
   {
+    "Author": "kawaii, NightmareXIV, Wah",
+    "Name": "Avarice",
+    "InternalName": "Avarice",
+    "AssemblyVersion": "2.2.0.16",
+    "Description": "Positional feedback with pixel perfect rear/flank tracking, range indicators, and more.",
+    "ApplicableVersion": "any",
+    "RepoUrl": "https://github.com/kaldigo/Avarice",
+    "Tags": [
+      "combat"
+    ],
+    "DalamudApiLevel": 15,
+    "LoadRequiredState": 0,
+    "LoadSync": false,
+    "CanUnloadAsync": false,
+    "LoadPriority": 0,
+    "IconUrl": "https://raw.githubusercontent.com/kaldigo/Avarice/v2.2.0.16/Assets/avarice_icon.png",
+    "Punchline": "Positional feedback with pixel perfect rear/flank tracking, range indicators, and more.",
+    "AcceptsFeedback": true,
+    "IsTestingExclusive": true,
+    "TestingAssemblyVersion": "2.2.0.16",
+    "TestingDalamudApiLevel": 15,
+    "Changelog": "Validated source update. Development preview; native acceptance remains separate.",
+    "DownloadLinkInstall": "https://github.com/kaldigo/Avarice/releases/download/v2.2.0.16/Avarice.zip",
+    "DownloadLinkUpdate": "https://github.com/kaldigo/Avarice/releases/download/v2.2.0.16/Avarice.zip",
+    "DownloadLinkTesting": "https://github.com/kaldigo/Avarice/releases/download/v2.2.0.16/Avarice.zip"
+  },
+  {
     "Author": "kaldigo; based on MidoriKami's ExpandedHotbars",
     "Name": "ExpandedHotbars Plus",
     "InternalName": "ExpandedHotbarsPlus",
@@ -319,7 +346,9 @@
     "Changelog": "Validated source update. Development preview; native acceptance remains separate.",
     "DownloadLinkInstall": "https://github.com/kaldigo/WrathCombo/releases/download/v1.0.4.105/WrathCombo.zip",
     "DownloadLinkUpdate": "https://github.com/kaldigo/WrathCombo/releases/download/v1.0.4.105/WrathCombo.zip",
-    "DownloadLinkTesting": "https://github.com/kaldigo/WrathCombo/releases/download/v1.0.4.105/WrathCombo.zip"
+    "DownloadLinkTesting": "https://github.com/kaldigo/WrathCombo/releases/download/testing-v1.0.4.106/WrathCombo.zip",
+    "TestingAssemblyVersion": "1.0.4.106",
+    "TestingDalamudApiLevel": 15
   },
   {
     "Author": "XIV Sync Manager contributors",

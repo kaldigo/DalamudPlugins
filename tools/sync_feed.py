@@ -117,6 +117,7 @@ def validate_policies(policies, expected):
                 policy.get('repository') != 'kaldigo/AetherSync' or policy.get('channel') != 'stable'):
             raise ValueError('AetherSync stable publication must use its explicitly approved source and channel')
         if policy['mode'] == 'testing-only' and (name, policy.get('repository')) not in {
+                ('Avarice', 'kaldigo/Avarice'),
                 ('RotationSolver', 'kaldigo/RotationSolverReborn'),
                 ('XivSyncManager', 'kaldigo/xiv-sync-manager'),
                 ('AetherSync', 'kaldigo/AetherSync')}:

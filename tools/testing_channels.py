@@ -10,7 +10,7 @@ import urllib.request
 import zipfile
 
 ROOT = Path(__file__).resolve().parents[1]
-REVIEWED_SHARED_TESTING = {'XivSyncManager': 'kaldigo/xiv-sync-manager', 'AetherSync': 'kaldigo/AetherSync'}
+REVIEWED_SHARED_TESTING = {'Avarice': 'kaldigo/Avarice', 'XivSyncManager': 'kaldigo/xiv-sync-manager', 'AetherSync': 'kaldigo/AetherSync'}
 
 
 def version(value):

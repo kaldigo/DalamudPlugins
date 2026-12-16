@@ -106,5 +106,14 @@
     "automation": "owner-approved-automatic-rebrand",
     "versioning": "four-part-incrementing-revision",
     "channel": "stable"
+  },
+  "Avarice": {
+    "mode": "testing-only",
+    "repository": "kaldigo/Avarice",
+    "workflow": "release-fork.yml",
+    "branch": "testing",
+    "publication": "verified-immutable-testing-tag",
+    "upstream": "PunishXIV/Avarice",
+    "versioning": "four-part-incrementing-revision"
   }
 }
