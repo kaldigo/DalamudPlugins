@@ -348,8 +348,8 @@
     "Changelog": "Validated source update. Development preview; native acceptance remains separate.",
     "DownloadLinkInstall": "https://github.com/kaldigo/WrathCombo/releases/download/v1.0.4.105/WrathCombo.zip",
     "DownloadLinkUpdate": "https://github.com/kaldigo/WrathCombo/releases/download/v1.0.4.105/WrathCombo.zip",
-    "DownloadLinkTesting": "https://github.com/kaldigo/WrathCombo/releases/download/testing-v1.0.4.107/WrathCombo.zip",
-    "TestingAssemblyVersion": "1.0.4.107",
+    "DownloadLinkTesting": "https://github.com/kaldigo/WrathCombo/releases/download/testing-v1.0.4.108/WrathCombo.zip",
+    "TestingAssemblyVersion": "1.0.4.108",
     "TestingDalamudApiLevel": 15
   },
   {
