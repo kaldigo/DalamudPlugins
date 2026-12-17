@@ -346,7 +346,9 @@
     "Changelog": "Validated source update. Development preview; native acceptance remains separate.",
     "DownloadLinkInstall": "https://github.com/kaldigo/WrathCombo/releases/download/v1.0.4.113/WrathCombo.zip",
     "DownloadLinkUpdate": "https://github.com/kaldigo/WrathCombo/releases/download/v1.0.4.113/WrathCombo.zip",
-    "DownloadLinkTesting": "https://github.com/kaldigo/WrathCombo/releases/download/v1.0.4.113/WrathCombo.zip"
+    "DownloadLinkTesting": "https://github.com/kaldigo/WrathCombo/releases/download/testing-v1.0.4.114/WrathCombo.zip",
+    "TestingAssemblyVersion": "1.0.4.114",
+    "TestingDalamudApiLevel": 15
   },
   {
     "Author": "XIV Sync Manager contributors",
