@@ -91,3 +91,15 @@ upstream updates remain authorized and continue in the stable channel. The
 internal source branch remains named `testing`; installation does not require
 Dalamud testing mode. XivSyncManager remains testing-only.
 Native in-game coexistence acceptance remains explicit and cannot be proven by CI.
+
+
+HUDManagerFork is an owner-approved internal-ID exception (2026-12-18). Dalamud
+filters custom feeds using the official HUDManager ID, so the fork's DLL,
+manifest and archive use HUDManagerFork while its visible HUD Manager name,
+/hudman commands, public namespaces and settings format remain upstream-compatible.
+First load copies official settings into the independent HUDManagerFork.json;
+subsequent loads preserve the fork's own settings. The original is untouched.
+Central registration replaces the blocked HUDManager entry, follows the verified
+kaldigo/HUDManager source feed and retains its checked routine-preview release
+policy. Existing immutable releases are preserved. This exception does not
+rename other plugins or promote a testing-only candidate to stable.

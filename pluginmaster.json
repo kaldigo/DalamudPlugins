@@ -224,8 +224,8 @@
   {
     "Author": "nebel (prev. ascclemens, Necoji)",
     "Name": "HUD Manager",
-    "InternalName": "HUDManager",
-    "AssemblyVersion": "2.7.2.4",
+    "InternalName": "HUDManagerFork",
+    "AssemblyVersion": "2.7.2.5",
     "Description": "- Save infinite HUD layouts\n- Edit your HUD with precision\n- Automatically swap between HUD layouts based on conditions\n- Make child layouts that only affect desired HUD elements\n- Change visibility of job gauges\n- Export and import layouts from text",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/kaldigo/HUDManager",
@@ -237,10 +237,10 @@
     "IconUrl": "https://raw.githubusercontent.com/kaldigo/HUDManager/master/HUDManager/images/icon.png",
     "Punchline": "Take total control over your HUD.",
     "AcceptsFeedback": true,
-    "Changelog": "Validated fork update from source eb08cb1087d9194bf759de96f8981a47754e03a3. Build, configuration, merge-policy and package checks passed. Preserves the fork's import conversion and icon customizations. Development preview; native UI acceptance testing remains separate.",
-    "DownloadLinkInstall": "https://github.com/kaldigo/HUDManager/releases/download/v2.7.2.4/HUDManager.zip",
-    "DownloadLinkUpdate": "https://github.com/kaldigo/HUDManager/releases/download/v2.7.2.4/HUDManager.zip",
-    "DownloadLinkTesting": "https://github.com/kaldigo/HUDManager/releases/download/v2.7.2.4/HUDManager.zip"
+    "Changelog": "Validated fork update from source 87a1f99fd169ee933f94b59ab9561fa9577b8e22. Build, configuration, merge-policy and package checks passed. Preserves the fork's import conversion, compatible settings migration and icon customizations. Development preview; native UI acceptance testing remains separate.",
+    "DownloadLinkInstall": "https://github.com/kaldigo/HUDManager/releases/download/v2.7.2.5/HUDManagerFork.zip",
+    "DownloadLinkUpdate": "https://github.com/kaldigo/HUDManager/releases/download/v2.7.2.5/HUDManagerFork.zip",
+    "DownloadLinkTesting": "https://github.com/kaldigo/HUDManager/releases/download/v2.7.2.5/HUDManagerFork.zip"
   },
   {
     "Author": "the Puni.sh Quest Squad",

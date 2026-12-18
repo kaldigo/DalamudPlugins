@@ -116,7 +116,7 @@
     "upstream": "PunishXIV/Avarice",
     "versioning": "four-part-incrementing-revision"
   },
-  "HUDManager": {
+  "HUDManagerFork": {
     "mode": "routine-auto-release",
     "repository": "kaldigo/HUDManager",
     "channel": "preview",
