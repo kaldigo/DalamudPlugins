@@ -70,5 +70,11 @@
     "plugins": [
       "AetherSync"
     ]
+  },
+  {
+    "url": "https://raw.githubusercontent.com/kaldigo/HUDManager/master/pluginmaster.json",
+    "plugins": [
+      "HUDManager"
+    ]
   }
 ]

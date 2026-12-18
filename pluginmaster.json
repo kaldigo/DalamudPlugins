@@ -174,7 +174,7 @@
     "Author": "kaldigo; based on MidoriKami's ExpandedHotbars",
     "Name": "ExpandedHotbars Plus",
     "InternalName": "ExpandedHotbarsPlus",
-    "AssemblyVersion": "1.0.1.38",
+    "AssemblyVersion": "1.0.1.39",
     "Description": "Create hotbars of any size, spacing, and keybinds, with functions to show and hide these bars dynamically.",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/kaldigo/ExpandedHotbars",
@@ -189,10 +189,10 @@
     "IconUrl": "https://raw.githubusercontent.com/kaldigo/ExpandedHotbars/master/ExpandedHotbars/images/icon.png",
     "Punchline": "Add and control an unlimited number of custom additional hotbars.",
     "AcceptsFeedback": false,
-    "Changelog": "Validated fork update from source 33df50c28301f6d316e330b6fc09ae300a3dbc27. Build, configuration, merge-policy and package checks passed. Preserves the fork's auto-close and icon customizations. Development preview; native UI acceptance testing remains separate.",
-    "DownloadLinkInstall": "https://github.com/kaldigo/ExpandedHotbars/releases/download/v1.0.1.38/ExpandedHotbarsPlus.zip",
-    "DownloadLinkUpdate": "https://github.com/kaldigo/ExpandedHotbars/releases/download/v1.0.1.38/ExpandedHotbarsPlus.zip",
-    "DownloadLinkTesting": "https://github.com/kaldigo/ExpandedHotbars/releases/download/v1.0.1.38/ExpandedHotbarsPlus.zip"
+    "Changelog": "Validated fork update from source cdb3b631141b640580c6b8bf327d3cd4a50a2661. Build, configuration, merge-policy and package checks passed. Preserves the fork's auto-close and icon customizations. Development preview; native UI acceptance testing remains separate.",
+    "DownloadLinkInstall": "https://github.com/kaldigo/ExpandedHotbars/releases/download/v1.0.1.39/ExpandedHotbarsPlus.zip",
+    "DownloadLinkUpdate": "https://github.com/kaldigo/ExpandedHotbars/releases/download/v1.0.1.39/ExpandedHotbarsPlus.zip",
+    "DownloadLinkTesting": "https://github.com/kaldigo/ExpandedHotbars/releases/download/v1.0.1.39/ExpandedHotbarsPlus.zip"
   },
   {
     "Author": "Ice",
@@ -220,6 +220,27 @@
     "RepoUrl": "https://github.com/kaldigo/ExplorersIceboxPlus",
     "IconUrl": "https://raw.githubusercontent.com/kaldigo/ExplorersIceboxPlus/v1.1.0.5/assets/icon.png",
     "Changelog": "Restores the original Icebox identity and settings path. Includes Stockpile and Progression. Disable the retired Plus build before switching."
+  },
+  {
+    "Author": "nebel (prev. ascclemens, Necoji)",
+    "Name": "HUD Manager",
+    "InternalName": "HUDManager",
+    "AssemblyVersion": "2.7.2.4",
+    "Description": "- Save infinite HUD layouts\n- Edit your HUD with precision\n- Automatically swap between HUD layouts based on conditions\n- Make child layouts that only affect desired HUD elements\n- Change visibility of job gauges\n- Export and import layouts from text",
+    "ApplicableVersion": "any",
+    "RepoUrl": "https://github.com/kaldigo/HUDManager",
+    "DalamudApiLevel": 15,
+    "LoadRequiredState": 0,
+    "LoadSync": false,
+    "CanUnloadAsync": false,
+    "LoadPriority": 0,
+    "IconUrl": "https://raw.githubusercontent.com/kaldigo/HUDManager/master/HUDManager/images/icon.png",
+    "Punchline": "Take total control over your HUD.",
+    "AcceptsFeedback": true,
+    "Changelog": "Validated fork update from source eb08cb1087d9194bf759de96f8981a47754e03a3. Build, configuration, merge-policy and package checks passed. Preserves the fork's import conversion and icon customizations. Development preview; native UI acceptance testing remains separate.",
+    "DownloadLinkInstall": "https://github.com/kaldigo/HUDManager/releases/download/v2.7.2.4/HUDManager.zip",
+    "DownloadLinkUpdate": "https://github.com/kaldigo/HUDManager/releases/download/v2.7.2.4/HUDManager.zip",
+    "DownloadLinkTesting": "https://github.com/kaldigo/HUDManager/releases/download/v2.7.2.4/HUDManager.zip"
   },
   {
     "Author": "the Puni.sh Quest Squad",

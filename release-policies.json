@@ -115,5 +115,14 @@
     "publication": "verified-immutable-testing-tag",
     "upstream": "PunishXIV/Avarice",
     "versioning": "four-part-incrementing-revision"
+  },
+  "HUDManager": {
+    "mode": "routine-auto-release",
+    "repository": "kaldigo/HUDManager",
+    "channel": "preview",
+    "workflow": "release-fork.yml",
+    "branch": "master",
+    "upstream": "zacharied/FFXIV-Plugin-HudManager",
+    "versioning": "four-part-incrementing-revision"
   }
 }
