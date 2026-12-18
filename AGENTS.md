@@ -1,5 +1,14 @@
 # Repository maintenance
 
+Maintained forks retain upstream identity unless the owner explicitly requests
+a rebrand. Compare both the publisher feed and the original package. Preserve
+their respective names, InternalName, DLL and manifest filenames, configuration,
+commands, IPC and public integration contracts. Keep the collection icon and
+requested features isolated from upstream code. Avoid unrelated edits and
+prefer packaging overrides. Set up and verify scheduled upstream sync, checked
+routine releases and feed registration under the original ID. AutoRetainer,
+Questionable and Stylist are examples. Separate IDs are explicit exceptions.
+
 This is the central plugin install feed and the shared release infrastructure.
 Follow `docs/ADDING-PLUGINS.md` when adding any plugin. Do not add a feed entry alone:
 register its source and explicit release policy, and equip new maintained forks
