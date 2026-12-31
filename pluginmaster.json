@@ -47,9 +47,9 @@
     "IconUrl": "https://raw.githubusercontent.com/kaldigo/FFXIVAetherform/v0.4.0.140/assets/icon.png",
     "DownloadLinkInstall": "https://github.com/kaldigo/FFXIVAetherform/releases/download/v0.4.0.140/Aetherform.zip",
     "DownloadLinkUpdate": "https://github.com/kaldigo/FFXIVAetherform/releases/download/v0.4.0.140/Aetherform.zip",
-    "DownloadLinkTesting": "https://github.com/kaldigo/FFXIVAetherform/releases/download/testing-v0.5.0.3/Aetherform.zip",
+    "DownloadLinkTesting": "https://github.com/kaldigo/FFXIVAetherform/releases/download/testing-v0.5.0.4/Aetherform.zip",
     "Changelog": "Promotes the tested V4 refitter and current female and male body shapes to stable. Includes Customize+ alignment, updated physics and movement, automatic gear refits with improved drape and clearance, matching glove and boot boundaries, and appearance fixes. Existing settings and integrations are retained.",
-    "TestingAssemblyVersion": "0.5.0.3",
+    "TestingAssemblyVersion": "0.5.0.4",
     "TestingDalamudApiLevel": 15
   },
   {
