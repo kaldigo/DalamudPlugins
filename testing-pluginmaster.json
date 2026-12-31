@@ -30,7 +30,7 @@
     "Author": "kaldigo",
     "Name": "Aetherform",
     "InternalName": "Aetherform",
-    "AssemblyVersion": "0.4.0.102",
+    "AssemblyVersion": "0.4.0.140",
     "ApplicableVersion": "any",
     "DalamudApiLevel": 15,
     "LoadRequiredState": 0,
@@ -44,12 +44,12 @@
       "aetherform",
       "penumbra"
     ],
-    "IconUrl": "https://raw.githubusercontent.com/kaldigo/FFXIVAetherform/v0.4.0.102/assets/icon.png",
-    "DownloadLinkInstall": "https://github.com/kaldigo/FFXIVAetherform/releases/download/v0.4.0.102/Aetherform.zip",
-    "DownloadLinkUpdate": "https://github.com/kaldigo/FFXIVAetherform/releases/download/v0.4.0.102/Aetherform.zip",
-    "DownloadLinkTesting": "https://github.com/kaldigo/FFXIVAetherform/releases/download/testing-v0.4.0.139/Aetherform.zip",
-    "Changelog": "Adds native tails and ears plus reusable shader/texture overlays with all fifteen JxT packs, colour presets and independent custom inks. Includes the Aetherloom-style overlay editor, shared Kitty/Wolfy palettes and the skin/body-hair material routing fix. Removes standalone Aethertuft/Aetherstripe linking and management; saved legacy keys cannot re-enable mods, and existing standalone mod states are preserved. Preserves native ordered Aetherloom overlay lists, disabled selections and remembered colours. Retains the validated refit runtime and body features. In-game visual confirmation remains separate from artifact and regression checks.",
-    "TestingAssemblyVersion": "0.4.0.139",
+    "IconUrl": "https://raw.githubusercontent.com/kaldigo/FFXIVAetherform/v0.4.0.140/assets/icon.png",
+    "DownloadLinkInstall": "https://github.com/kaldigo/FFXIVAetherform/releases/download/v0.4.0.140/Aetherform.zip",
+    "DownloadLinkUpdate": "https://github.com/kaldigo/FFXIVAetherform/releases/download/v0.4.0.140/Aetherform.zip",
+    "DownloadLinkTesting": "https://github.com/kaldigo/FFXIVAetherform/releases/download/testing-v0.5.0.1/Aetherform.zip",
+    "Changelog": "Promotes the tested V4 refitter and current female and male body shapes to stable. Includes Customize+ alignment, updated physics and movement, automatic gear refits with improved drape and clearance, matching glove and boot boundaries, and appearance fixes. Existing settings and integrations are retained.",
+    "TestingAssemblyVersion": "0.5.0.1",
     "TestingDalamudApiLevel": 15
   },
   {
@@ -198,7 +198,7 @@
     "Author": "Ice",
     "Name": "Explorer's Icebox",
     "InternalName": "ExplorersIcebox",
-    "AssemblyVersion": "1.1.0.7",
+    "AssemblyVersion": "1.1.0.8",
     "Description": "A little helper that lets you level up, or gather all the materials on Island Sanctary. Requires Navmesh & Visland.\nPop open a cold one while the tedious parts of exploration is handled by your good friend cousin robby",
     "ApplicableVersion": "any",
     "Tags": [
@@ -213,13 +213,13 @@
     "LoadPriority": 0,
     "Punchline": "What if, we held hands underneath the quartz mountain.",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://github.com/kaldigo/ExplorersIceboxPlus/releases/download/v1.1.0.7/ExplorersIcebox.zip",
-    "DownloadLinkUpdate": "https://github.com/kaldigo/ExplorersIceboxPlus/releases/download/v1.1.0.7/ExplorersIcebox.zip",
-    "DownloadLinkTesting": "https://github.com/kaldigo/ExplorersIceboxPlus/releases/download/v1.1.0.7/ExplorersIcebox.zip",
+    "DownloadLinkInstall": "https://github.com/kaldigo/ExplorersIceboxPlus/releases/download/v1.1.0.8/ExplorersIcebox.zip",
+    "DownloadLinkUpdate": "https://github.com/kaldigo/ExplorersIceboxPlus/releases/download/v1.1.0.8/ExplorersIcebox.zip",
+    "DownloadLinkTesting": "https://github.com/kaldigo/ExplorersIceboxPlus/releases/download/v1.1.0.8/ExplorersIcebox.zip",
     "IsTestingExclusive": false,
     "RepoUrl": "https://github.com/kaldigo/ExplorersIceboxPlus",
-    "IconUrl": "https://raw.githubusercontent.com/kaldigo/ExplorersIceboxPlus/v1.1.0.7/assets/icon.png",
-    "Changelog": "Cross-checks granary and workshop levels against island building models. Progression now shows the detected levels. Hover over them for details."
+    "IconUrl": "https://raw.githubusercontent.com/kaldigo/ExplorersIceboxPlus/v1.1.0.8/assets/icon.png",
+    "Changelog": "Fixes false Island locked results for Wood Opal and other gatherable materials in Stockpile and Progression. Tool, movement and area requirements still apply."
   },
   {
     "Author": "nebel (prev. ascclemens, Necoji)",
